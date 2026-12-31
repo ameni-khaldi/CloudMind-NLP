@@ -1,0 +1,83 @@
+<!doctype html><meta charset=utf-8><title>CloudMind</title><style>body{background:#10283e;color:ivory;font:2vw/1.4 Segoe UI;margin:5vw}h1,small,a{color:coral}section{display:none}img{max-height:42vh}pre{white-space:pre-wrap;font:1.3vw Segoe UI}button{font-size:2vw}meter{width:45vw}</style><button onclick="go(-1)">←</button> <button onclick="go(1)">→</button> <button onclick="document.documentElement.requestFullscreen()">Plein écran</button> <a href="http://127.0.0.1:8765" target="_blank">Démo</a><section><small>CLOUDMIND / 1</small><h1>CloudMind AI</h1><p>Ameni Khaldi et Khaled Abdelltif | M2DSSD</p><details><summary>Notes</summary><pre>Ameni Khaldi et Khaled Abdelltif | M2DSSD
+
+Comment répondre à une question sur un logiciel et exploiter un corpus hôtelier sans transformer un avis en politique commerciale ?
+
+Le logiciel pris en charge est CloudMind. Le service associe une aide technique à une exploration des avis. Le support Hilton et les erreurs Chrome sont traités dans des périmètres séparés.
+
+Abstract
+We evaluate four retrieval strategies over the original 100,000 simulated hotel reviews. Hybrid retrieval performs best on aspect labels. Technical support is evaluated separately from opinion search.</pre></details></section><section><small>CLOUDMIND / 2</small><h1>Corpus et provenance</h1><p>Les empreintes SHA-256 des CSV des deux projets concordent. Sur 31 colonnes, 100 000 identifiants distincts couvrent 50 hôtels et 25 villes. La langue déclarée est toujours en. La valeur is_synthetic vaut toujours 1. Aucune enquête auprès de clients réels ne peut être déduite de ces résultats.</p><details><summary>Notes</summary><pre>Les empreintes SHA-256 des CSV des deux projets concordent. Sur 31 colonnes, 100 000 identifiants distincts couvrent 50 hôtels et 25 villes. La langue déclarée est toujours en. La valeur is_synthetic vaut toujours 1. Aucune enquête auprès de clients réels ne peut être déduite de ces résultats.
+
+70 134 textes distincts. Une répétition compte dans les indicateurs par séjour, mais une seule fois parmi les passages proposés. Les deux champs incomplets sont response_time_hours (70 996 absences) et resolved_in_days (79 220). Une absence ne vaut pas zéro.
+
+50 916 avis positifs, 25 996 neutres, 23 088 négatifs. Les 42 509 plaintes sont identifiées par has_complaint. Le thème principal sert de catégorie indicative. Une plainte ne signifie donc pas simplement un avis négatif.
+
+Le laboratoire conserve la classification de phase 3 avec son vocabulaire filtré, son hachage et ses poids IDF. Le tableau de bord emploie les étiquettes du fichier.</pre></details></section><section><small>CLOUDMIND / 3</small><h1>Architecture locale</h1><p>CSV  &gt;  lots SQLite  &gt;  cache par texte  &gt;  FAISS
+                                      |                       |
+                                  FTS5                  MiniLM
+                                      |                       |
+Navigateur  &gt;  serveur Python  &gt;  recherche hybride
+                                      |                       |
+Guide JSON  &gt;  routage     &gt;  extraits  &gt;  Qwen  &gt;  citations</p><details><summary>Notes</summary><pre>CSV  &gt;  lots SQLite  &gt;  cache par texte  &gt;  FAISS
+                                      |                       |
+                                  FTS5                  MiniLM
+                                      |                       |
+Navigateur  &gt;  serveur Python  &gt;  recherche hybride
+                                      |                       |
+Guide JSON  &gt;  routage     &gt;  extraits  &gt;  Qwen  &gt;  citations
+
+Schéma : r(rowid, review_id, métadonnées, k) rejoint f(rowid, body) par rowid. Le vecteur FAISS de rang i correspond à rowid i+1. Le cache vec(k,v) stocke les vecteurs binaires. Le journal activity conserve question, méthode, temps, escalade et vote.
+
+Le modèle anglais quantifié limite la mémoire. Les 384 composantes float32 occupent 153,6 Mo pour 100 000 lignes. La recherche exacte évite un entraînement supplémentaire sur un ordinateur de 16 Go équipé d’une GTX 1650 de 4 Go. Le calcul reste sur CPU.</pre></details></section><section><small>CLOUDMIND / 4</small><h1>Recherche et génération</h1><p>1. Reconnaître le produit, les filtres et les relances simples. Envoyer les demandes de fréquence vers SQL. Refuser les politiques non documentées reconnues.</p><details><summary>Notes</summary><pre>1. Reconnaître le produit, les filtres et les relances simples. Envoyer les demandes de fréquence vers SQL. Refuser les politiques non documentées reconnues.
+
+2. Normaliser les espaces. Conserver les négations et la ponctuation. MiniLM agrège les tokens hors remplissage, puis les phrases normalisées sont moyennées et normalisées par avis. Le produit scalaire devient le cosinus.
+
+3. BM25 pondère les termes selon leur fréquence et la longueur du texte. Fusionner les listes par somme de 1/(60 + rang). Le reclassement teste 30 candidats avec 20 % de fusion redimensionnée, 55 % de cosinus et 25 % de couverture lexicale. Ces poids sont heuristiques.
+
+4. Au plus trois avis ou deux fiches techniques alimentent Qwen 0,5B quantifié. La vérification des identifiants ne garantit pas la fidélité. Le seuil de similarité est indicatif. Lorsque les preuves manquent, proposer un humain.</pre></details></section><section><small>CLOUDMIND / 5</small><h1>Interface locale</h1><img src="interface.png"><p>La discussion permet de choisir les filtres et le moteur. Les questions sont enregistrées localement. La synthèse Qwen est facultative.</p><details><summary>Notes</summary><pre>La discussion permet de choisir les filtres et le moteur. Les questions sont enregistrées localement. La synthèse Qwen est facultative.</pre></details></section><section><small>CLOUDMIND / 6</small><h1>Protocole expérimental</h1><p>Le premier millier a servi à valider l’indexation avant le passage aux 100 000 lignes. Le premier essai sur avis entiers a pris 37,77 s et le second sur phrases mises en cache 20,06 s. Une seule exécution par configuration ne suffit pas à isoler un effet causal.</p><details><summary>Notes</summary><pre>Le premier millier a servi à valider l’indexation avant le passage aux 100 000 lignes. Le premier essai sur avis entiers a pris 37,77 s et le second sur phrases mises en cache 20,06 s. Une seule exécution par configuration ne suffit pas à isoler un effet causal.
+
+Les 50 questions thématiques comprennent 12 exemples de développement et 38 de test. La pertinence binaire exige une correspondance avec le thème principal ou secondaire. La séparation porte sur les questions. Les trois partitions du CSV sont recherchables. Aucun apprentissage sur les questions de test.
+
+P@5 = nombre de résultats pertinents divisé par cinq. R@5 divise ce nombre par tous les textes distincts pertinents. MRR@5 utilise le rang inverse du premier succès. Hit@5 vaut un si au moins un résultat convient. nDCG@5 pondère les gains par 1/log2(rang+1) et normalise par le classement idéal.
+
+Les essais suivent un ordre fixe. Le chargement et les caches peuvent favoriser les dernières méthodes. Les temps ne constituent pas un classement fiable.</pre></details></section><section><small>CLOUDMIND / 7</small><h1>Comparaison à cinq résultats</h1><div>semantic <meter max="1" value="0.963158"></meter> 96.3%</div><div>bm25 <meter max="1" value="0.752632"></meter> 75.3%</div><div>hybrid <meter max="1" value="0.978947"></meter> 97.9%</div><div>rerank <meter max="1" value="0.963158"></meter> 96.3%</div><p>Précision à cinq résultats</p><details><summary>Notes</summary><pre>Méthode       P@5       R@5       MRR       Hit       nDCG       ms
+
+1 000 avis
+semantic    0.92105  0.02775  0.93640  1.00000  0.91776  4.52423
+bm25        0.70000  0.02105  0.73421  0.78947  0.70245  1.80910
+hybrid      0.89474  0.02691  0.94298  0.97368  0.89920  4.71667
+rerank      0.90526  0.02725  0.92983  0.97368  0.90421  10.08431
+
+100 000 avis
+semantic    0.96316  0.00041  0.97368  0.97368  0.96577  258.71452
+bm25        0.75263  0.00032  0.76316  0.76316  0.75485  273.16384
+hybrid      0.97895  0.00042  1.00000  1.00000  0.98160  42.76114
+rerank      0.96316  0.00041  0.97368  0.97368  0.96577  31.60376
+
+La recherche hybride retrouve 186 passages pertinents sur 190. Le reclassement en retrouve 183. La couverture lexicale peut pénaliser les paraphrases. Sur 1 000 avis, la méthode sémantique arrivait en tête. Le rappel très faible résulte aussi du nombre important de textes partageant un thème.
+
+Les quatre erreurs hybrides concernent service attitude, distance to transport et convenient neighborhood. Une annotation indépendante devrait évaluer le sens précis et la polarité.</pre></details></section><section><small>CLOUDMIND / 8</small><h1>Support et escalade</h1><p>15/15 décisions conformes sur des scénarios ciblés. Quatre demandes ont été escaladées. Cet essai vérifie le premier identifiant ou le refus, sans évaluer la justesse de chaque phrase.</p><details><summary>Notes</summary><pre>15/15 décisions conformes sur des scénarios ciblés. Quatre demandes ont été escaladées. Cet essai vérifie le premier identifiant ou le refus, sans évaluer la justesse de chaque phrase.
+
+CloudMind resume indexing after a crash
+Qwen • à vérifier • CloudMind resume indexing after a crash
+
+[CM3] CloudMind • index • How to resume indexing after a crash? Reprendre une indexation interrompue. Fermez le serveur puis relancez python engine.py 100000 dans le même dossier. Conservez cache.db et 100000.db. Le dernier lot validé est repris automatiquement.
+
+How to modify a direct Hilton reservation?
+Repli sur extraits • génération indisponible ou citations invalides • [H1] Hilton Honors uniquement • How to modify a direct Hilton reservation? Modifier une réservation Hilton directe. Ouvrez votre compte Hilton Honors, recherchez le séjour puis choisissez View/edit. Pour un achat via un tiers, adressez-vous à cet intermédiaire.
+
+What is the cancellation policy?
+Incertain • Informations insuffisantes. Contactez le support humain ou l’établissement pour confirmation.</pre></details></section><section><small>CLOUDMIND / 9</small><h1>Limites et perspectives</h1><p>La génération reprend parfois la question. Pour Hilton, le contrôle de sortie a déclenché le retour aux extraits. Deux essais ne permettent pas de mesurer le taux d’hallucination. Une étude avec juges humains, un groupe sans RAG et des demandes multilingues reste nécessaire.</p><details><summary>Notes</summary><pre>La génération reprend parfois la question. Pour Hilton, le contrôle de sortie a déclenché le retour aux extraits. Deux essais ne permettent pas de mesurer le taux d’hallucination. Une étude avec juges humains, un groupe sans RAG et des demandes multilingues reste nécessaire.
+
+Le routage par mots-clés peut manquer une intention. Les sources externes ne couvrent pas les 50 hôtels. Il faut obtenir des documents validés par établissement avant de répondre aux questions contractuelles. Les avis répétitifs rendent le test thématique plus facile.
+
+Conclusion : conserver la fusion hybride pour ce corpus. Mesurer les gains sur des tickets indépendants avant une mise en service.
+
+Sources et artefacts
+Projet_NLP.pdf, §7. CloudMind phase3.py et CSV original.
+https://huggingface.co/Xenova/all-MiniLM-L6-v2
+https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF
+https://sqlite.org/fts5.html
+https://faiss.ai/
+https://www.hilton.com/en/help-center/reservations/how-to-change-your-reservation/
+https://support.google.com/chrome/answer/95669?hl=en
+https://github.com/ameni-khaldi/CloudMind-NLP</pre></details></section><script>let i=0,s=document.querySelectorAll('section');function go(n){s[i].style.display='none';i=(i+n+s.length)%s.length;s[i].style.display='block'}go(0);onkeydown=e=>{if(e.key=='ArrowRight')go(1);if(e.key=='ArrowLeft')go(-1)}</script>

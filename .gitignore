@@ -1,0 +1,13 @@
+.*
+
+!.gitignore
+*.csv
+*.db*
+*.tmp
+*.faiss
+*.zip
+encoder/
+__pycache__/
+text_classifier_state.json
+*.pdf
+!Rapport.pdf

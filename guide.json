@@ -1,0 +1,12 @@
+[
+["CM1","CloudMind • recherche","How to filter results and select a hotel? Filtrer les avis par hôtel, sentiment ou catégorie. Dans la barre latérale, choisissez un établissement puis un thème principal. Les filtres se cumulent. Relancez la question après chaque modification."],
+["CM2","CloudMind • dépannage","Why are search results empty? Aucun résultat, recherche vide. 1. Réinitialisez les filtres. 2. Essayez une question en anglais. 3. Passez de BM25 à semantic pour retrouver les synonymes."],
+["CM3","CloudMind • index","How to resume indexing after a crash? Reprendre une indexation interrompue. Fermez le serveur puis relancez python engine.py 100000 dans le même dossier. Conservez cache.db et 100000.db. Le dernier lot validé est repris automatiquement."],
+["CM4","CloudMind • scores","How to interpret confidence scores? Le score de similarité cosinus mesure la proximité des textes. Il ne représente pas une probabilité de vérité. Le rang initial précède le reclassement."],
+["CM5","CloudMind • données","Are these reviews real? Les données sont-elles réelles ? Le champ is_synthetic vaut 1 sur toutes les lignes. Les avis simulés ne définissent aucune règle hôtelière."],
+["CM6","CloudMind • modèle","How to disable the local language model? Pour désactiver la génération locale, décochez Qwen dans la barre latérale. La recherche affiche toujours les extraits."],
+["H1","Hilton Honors uniquement","How to modify a direct Hilton reservation? Modifier une réservation Hilton directe. Ouvrez votre compte Hilton Honors, recherchez le séjour puis choisissez View/edit. Pour un achat via un tiers, adressez-vous à cet intermédiaire.","https://www.hilton.com/en/help-center/reservations/how-to-change-your-reservation/"],
+["H2","Hilton uniquement","What is Hilton cancellation policy? Annulation Hilton. Vérifiez les conditions dans votre confirmation. Contactez directement l’établissement en cas de doute.","https://www.hilton.com/en/help-center/reservations/how-to-change-your-reservation/"],
+["G1","Google Chrome uniquement","Chrome ERR_INTERNET_DISCONNECTED error. Le navigateur indique une absence de connexion Internet sur l’appareil.","https://support.google.com/chrome/answer/95669?hl=en"],
+["G2","Google Chrome uniquement","Chrome ERR_CONNECTION_TIMED_OUT error. Le délai de connexion est dépassé. Une connexion lente ou une surcharge du site sont possibles.","https://support.google.com/chrome/answer/95669?hl=en"]
+]

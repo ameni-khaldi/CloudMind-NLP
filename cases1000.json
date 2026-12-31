@@ -1,0 +1,5094 @@
+[
+ {
+  "split": "dev",
+  "q": "What did guests say about morning buffet?",
+  "label": "breakfast",
+  "mode": "semantic",
+  "ids": [
+   "REV000719",
+   "REV000228",
+   "REV000337",
+   "REV000697",
+   "REV000573"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 1415.686199994525
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about morning buffet?",
+  "label": "breakfast",
+  "mode": "bm25",
+  "ids": [
+   "REV000655",
+   "REV000474",
+   "REV000326",
+   "REV000679",
+   "REV000785"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.121600006124936
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about morning buffet?",
+  "label": "breakfast",
+  "mode": "hybrid",
+  "ids": [
+   "REV000228",
+   "REV000337",
+   "REV000719",
+   "REV000697",
+   "REV000912"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.38479999138508
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about morning buffet?",
+  "label": "breakfast",
+  "mode": "rerank",
+  "ids": [
+   "REV000719",
+   "REV000228",
+   "REV000337",
+   "REV000697",
+   "REV000912"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.46850000298582
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about food at breakfast?",
+  "label": "breakfast",
+  "mode": "semantic",
+  "ids": [
+   "REV000930",
+   "REV000645",
+   "REV000376",
+   "REV000534",
+   "REV000719"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.4709000028669834
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about food at breakfast?",
+  "label": "breakfast",
+  "mode": "bm25",
+  "ids": [
+   "REV000645",
+   "REV000930",
+   "REV000020",
+   "REV000311",
+   "REV000376"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.009500007261522
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about food at breakfast?",
+  "label": "breakfast",
+  "mode": "hybrid",
+  "ids": [
+   "REV000930",
+   "REV000645",
+   "REV000376",
+   "REV000534",
+   "REV000757"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.906400001142174
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about food at breakfast?",
+  "label": "breakfast",
+  "mode": "rerank",
+  "ids": [
+   "REV000930",
+   "REV000645",
+   "REV000376",
+   "REV000534",
+   "REV000757"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.8541999965673313
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about early meal?",
+  "label": "breakfast",
+  "mode": "semantic",
+  "ids": [
+   "REV000989",
+   "REV000930",
+   "REV000757",
+   "REV000208",
+   "REV000719"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.9129000069806352
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about early meal?",
+  "label": "breakfast",
+  "mode": "bm25",
+  "ids": [],
+  "rel": [],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 0.24130000383593142
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about early meal?",
+  "label": "breakfast",
+  "mode": "hybrid",
+  "ids": [
+   "REV000989",
+   "REV000930",
+   "REV000757",
+   "REV000208",
+   "REV000719"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.167899998719804
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about early meal?",
+  "label": "breakfast",
+  "mode": "rerank",
+  "ids": [
+   "REV000989",
+   "REV000930",
+   "REV000757",
+   "REV000208",
+   "REV000719"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.260100002284162
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about coffee and breakfast choices?",
+  "label": "breakfast",
+  "mode": "semantic",
+  "ids": [
+   "REV000930",
+   "REV000911",
+   "REV000109",
+   "REV000700",
+   "REV000126"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.697299998952076
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about coffee and breakfast choices?",
+  "label": "breakfast",
+  "mode": "bm25",
+  "ids": [
+   "REV000725",
+   "REV000290",
+   "REV000817",
+   "REV000911",
+   "REV000470"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.1617000020341948
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about coffee and breakfast choices?",
+  "label": "breakfast",
+  "mode": "hybrid",
+  "ids": [
+   "REV000911",
+   "REV000700",
+   "REV000109",
+   "REV000502",
+   "REV000544"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.458299998077564
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about coffee and breakfast choices?",
+  "label": "breakfast",
+  "mode": "rerank",
+  "ids": [
+   "REV000911",
+   "REV000700",
+   "REV000109",
+   "REV000978",
+   "REV000502"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02631578947368421,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.656399993109517
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about dirty bathroom?",
+  "label": "cleanliness",
+  "mode": "semantic",
+  "ids": [
+   "REV000067",
+   "REV000086",
+   "REV000716",
+   "REV000530",
+   "REV000535"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.943600007914938
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about dirty bathroom?",
+  "label": "cleanliness",
+  "mode": "bm25",
+  "ids": [
+   "REV000214",
+   "REV000803",
+   "REV000210",
+   "REV000256",
+   "REV000345"
+  ],
+  "rel": [
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.005555555555555556,
+  "MRR5": 0.3333333333333333,
+  "hit5": 1,
+  "nDCG5": 0.16958010263680806,
+  "ms": 2.439300005789846
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about dirty bathroom?",
+  "label": "cleanliness",
+  "mode": "hybrid",
+  "ids": [
+   "REV000345",
+   "REV000086",
+   "REV000716",
+   "REV000933",
+   "REV000137"
+  ],
+  "rel": [
+   0,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 0.8,
+  "R5": 0.022222222222222223,
+  "MRR5": 0.5,
+  "hit5": 1,
+  "nDCG5": 0.6608397947263839,
+  "ms": 4.295100006856956
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about dirty bathroom?",
+  "label": "cleanliness",
+  "mode": "rerank",
+  "ids": [
+   "REV000086",
+   "REV000067",
+   "REV000716",
+   "REV000535",
+   "REV000530"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.710599998361431
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about clean sheets?",
+  "label": "cleanliness",
+  "mode": "semantic",
+  "ids": [
+   "REV000700",
+   "REV000877",
+   "REV000310",
+   "REV000228",
+   "REV000502"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.906900008791126
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about clean sheets?",
+  "label": "cleanliness",
+  "mode": "bm25",
+  "ids": [
+   "REV000305",
+   "REV000494",
+   "REV000961",
+   "REV000430",
+   "REV000105"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.680499994312413
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about clean sheets?",
+  "label": "cleanliness",
+  "mode": "hybrid",
+  "ids": [
+   "REV000228",
+   "REV000430",
+   "REV000105",
+   "REV000877",
+   "REV000189"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.487199999857694
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about clean sheets?",
+  "label": "cleanliness",
+  "mode": "rerank",
+  "ids": [
+   "REV000228",
+   "REV000877",
+   "REV000430",
+   "REV000105",
+   "REV000502"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.59960000787396
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about dust and stains?",
+  "label": "cleanliness",
+  "mode": "semantic",
+  "ids": [
+   "REV000700",
+   "REV000695",
+   "REV000918",
+   "REV000021",
+   "REV000154"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.203799995593727
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about dust and stains?",
+  "label": "cleanliness",
+  "mode": "bm25",
+  "ids": [
+   "REV000700",
+   "REV000276",
+   "REV000021",
+   "REV000007",
+   "REV000074"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 0.872799995704554
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about dust and stains?",
+  "label": "cleanliness",
+  "mode": "hybrid",
+  "ids": [
+   "REV000700",
+   "REV000021",
+   "REV000695",
+   "REV000918",
+   "REV000007"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.326900001615286
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about dust and stains?",
+  "label": "cleanliness",
+  "mode": "rerank",
+  "ids": [
+   "REV000700",
+   "REV000695",
+   "REV000021",
+   "REV000918",
+   "REV000007"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.607900002156384
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about housekeeping hygiene?",
+  "label": "cleanliness",
+  "mode": "semantic",
+  "ids": [
+   "REV000210",
+   "REV000310",
+   "REV000509",
+   "REV000758",
+   "REV000497"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.438899995875545
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about housekeeping hygiene?",
+  "label": "cleanliness",
+  "mode": "bm25",
+  "ids": [
+   "REV000514",
+   "REV000734",
+   "REV000545",
+   "REV000767",
+   "REV000769"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.5316000101156533
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about housekeeping hygiene?",
+  "label": "cleanliness",
+  "mode": "hybrid",
+  "ids": [
+   "REV000210",
+   "REV000734",
+   "REV000509",
+   "REV000271",
+   "REV000906"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.1589999930001795
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about housekeeping hygiene?",
+  "label": "cleanliness",
+  "mode": "rerank",
+  "ids": [
+   "REV000210",
+   "REV000509",
+   "REV000271",
+   "REV000497",
+   "REV000758"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.027777777777777776,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.701299989596009
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about friendly employees?",
+  "label": "staff",
+  "mode": "semantic",
+  "ids": [
+   "REV000109",
+   "REV000359",
+   "REV000501",
+   "REV000401",
+   "REV000106"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.753400004119612
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about friendly employees?",
+  "label": "staff",
+  "mode": "bm25",
+  "ids": [],
+  "rel": [],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 0.2108000044245273
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about friendly employees?",
+  "label": "staff",
+  "mode": "hybrid",
+  "ids": [
+   "REV000109",
+   "REV000359",
+   "REV000501",
+   "REV000401",
+   "REV000106"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.256600004737265
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about friendly employees?",
+  "label": "staff",
+  "mode": "rerank",
+  "ids": [
+   "REV000109",
+   "REV000359",
+   "REV000501",
+   "REV000401",
+   "REV000106"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.785200009588152
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about rude personnel?",
+  "label": "staff",
+  "mode": "semantic",
+  "ids": [
+   "REV000992",
+   "REV000770",
+   "REV000019",
+   "REV000089",
+   "REV000493"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.995899998699315
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about rude personnel?",
+  "label": "staff",
+  "mode": "bm25",
+  "ids": [],
+  "rel": [],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 0.19109999993816018
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about rude personnel?",
+  "label": "staff",
+  "mode": "hybrid",
+  "ids": [
+   "REV000992",
+   "REV000770",
+   "REV000019",
+   "REV000089",
+   "REV000493"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.484000004595146
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about rude personnel?",
+  "label": "staff",
+  "mode": "rerank",
+  "ids": [
+   "REV000992",
+   "REV000770",
+   "REV000019",
+   "REV000089",
+   "REV000493"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.87230000726413
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about helpful reception team?",
+  "label": "staff",
+  "mode": "semantic",
+  "ids": [
+   "REV000401",
+   "REV000538",
+   "REV000554",
+   "REV000411",
+   "REV000109"
+  ],
+  "rel": [
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "P5": 0.8,
+  "R5": 0.02531645569620253,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.830419897363192,
+  "ms": 4.562899994198233
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about helpful reception team?",
+  "label": "staff",
+  "mode": "bm25",
+  "ids": [
+   "REV000441",
+   "REV000517",
+   "REV000514",
+   "REV000987",
+   "REV000895"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.657699995324947
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about helpful reception team?",
+  "label": "staff",
+  "mode": "hybrid",
+  "ids": [
+   "REV000538",
+   "REV000554",
+   "REV000988",
+   "REV000112",
+   "REV000733"
+  ],
+  "rel": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.006329113924050633,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.3391602052736161,
+  "ms": 5.038499992224388
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about helpful reception team?",
+  "label": "staff",
+  "mode": "rerank",
+  "ids": [
+   "REV000538",
+   "REV000554",
+   "REV000733",
+   "REV000988",
+   "REV000112"
+  ],
+  "rel": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.006329113924050633,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.3391602052736161,
+  "ms": 4.661799990572035
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about service attitude?",
+  "label": "staff",
+  "mode": "semantic",
+  "ids": [
+   "REV000533",
+   "REV000109",
+   "REV000579",
+   "REV000745",
+   "REV000930"
+  ],
+  "rel": [
+   0,
+   1,
+   1,
+   0,
+   0
+  ],
+  "P5": 0.4,
+  "R5": 0.012658227848101266,
+  "MRR5": 0.5,
+  "hit5": 1,
+  "nDCG5": 0.38356636737133565,
+  "ms": 4.881400003796443
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about service attitude?",
+  "label": "staff",
+  "mode": "bm25",
+  "ids": [
+   "REV000060",
+   "REV000171",
+   "REV000150",
+   "REV000189",
+   "REV000328"
+  ],
+  "rel": [
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "P5": 0.2,
+  "R5": 0.006329113924050633,
+  "MRR5": 0.2,
+  "hit5": 1,
+  "nDCG5": 0.13120507751234178,
+  "ms": 2.2951999999349937
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about service attitude?",
+  "label": "staff",
+  "mode": "hybrid",
+  "ids": [
+   "REV000745",
+   "REV000150",
+   "REV000533",
+   "REV000633",
+   "REV000894"
+  ],
+  "rel": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 3.8736999995307997
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about service attitude?",
+  "label": "staff",
+  "mode": "rerank",
+  "ids": [
+   "REV000745",
+   "REV000533",
+   "REV000633",
+   "REV000150",
+   "REV000894"
+  ],
+  "rel": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 201.3429999933578
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about city center?",
+  "label": "location",
+  "mode": "semantic",
+  "ids": [
+   "REV000436",
+   "REV000735",
+   "REV000211",
+   "REV000289",
+   "REV000992"
+  ],
+  "rel": [
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 7.07400000828784
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about city center?",
+  "label": "location",
+  "mode": "bm25",
+  "ids": [
+   "REV000260",
+   "REV000108",
+   "REV000961",
+   "REV000507",
+   "REV000407"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   0
+  ],
+  "P5": 0.8,
+  "R5": 0.024691358024691357,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.8687949224876582,
+  "ms": 4.699099998106249
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about city center?",
+  "label": "location",
+  "mode": "hybrid",
+  "ids": [
+   "REV000507",
+   "REV000961",
+   "REV000348",
+   "REV000436",
+   "REV000211"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "P5": 0.6,
+  "R5": 0.018518518518518517,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.7227265726449519,
+  "ms": 4.961300001014024
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about city center?",
+  "label": "location",
+  "mode": "rerank",
+  "ids": [
+   "REV000507",
+   "REV000436",
+   "REV000211",
+   "REV000735",
+   "REV000289"
+  ],
+  "rel": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.006172839506172839,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.3391602052736161,
+  "ms": 4.106200009118766
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about near attractions?",
+  "label": "location",
+  "mode": "semantic",
+  "ids": [
+   "REV000884",
+   "REV000641",
+   "REV000256",
+   "REV000047",
+   "REV000795"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030864197530864196,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.349299997556955
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about near attractions?",
+  "label": "location",
+  "mode": "bm25",
+  "ids": [
+   "REV000494",
+   "REV000933",
+   "REV000047",
+   "REV000256",
+   "REV000598"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030864197530864196,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.0572999928845093
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about near attractions?",
+  "label": "location",
+  "mode": "hybrid",
+  "ids": [
+   "REV000256",
+   "REV000047",
+   "REV000494",
+   "REV000795",
+   "REV000598"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030864197530864196,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.5183000076795
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about near attractions?",
+  "label": "location",
+  "mode": "rerank",
+  "ids": [
+   "REV000256",
+   "REV000047",
+   "REV000795",
+   "REV000598",
+   "REV000494"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030864197530864196,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.009000000427477
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about distance to transport?",
+  "label": "location",
+  "mode": "semantic",
+  "ids": [
+   "REV000940",
+   "REV000941",
+   "REV000699",
+   "REV000618",
+   "REV000666"
+  ],
+  "rel": [
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "P5": 0.6,
+  "R5": 0.018518518518518517,
+  "MRR5": 0.3333333333333333,
+  "hit5": 1,
+  "nDCG5": 0.4468535299918563,
+  "ms": 5.2204999956302345
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about distance to transport?",
+  "label": "location",
+  "mode": "bm25",
+  "ids": [],
+  "rel": [],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 0.32410000858362764
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about distance to transport?",
+  "label": "location",
+  "mode": "hybrid",
+  "ids": [
+   "REV000940",
+   "REV000941",
+   "REV000699",
+   "REV000618",
+   "REV000666"
+  ],
+  "rel": [
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "P5": 0.6,
+  "R5": 0.018518518518518517,
+  "MRR5": 0.3333333333333333,
+  "hit5": 1,
+  "nDCG5": 0.4468535299918563,
+  "ms": 3.613499997300096
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about distance to transport?",
+  "label": "location",
+  "mode": "rerank",
+  "ids": [
+   "REV000940",
+   "REV000941",
+   "REV000699",
+   "REV000618",
+   "REV000666"
+  ],
+  "rel": [
+   0,
+   0,
+   1,
+   1,
+   1
+  ],
+  "P5": 0.6,
+  "R5": 0.018518518518518517,
+  "MRR5": 0.3333333333333333,
+  "hit5": 1,
+  "nDCG5": 0.4468535299918563,
+  "ms": 3.75069999427069
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about convenient neighborhood?",
+  "label": "location",
+  "mode": "semantic",
+  "ids": [
+   "REV000411",
+   "REV000696",
+   "REV000064",
+   "REV000638",
+   "REV000706"
+  ],
+  "rel": [
+   0,
+   0,
+   0,
+   1,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.006172839506172839,
+  "MRR5": 0.25,
+  "hit5": 1,
+  "nDCG5": 0.14606834984270645,
+  "ms": 4.680099998950027
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about convenient neighborhood?",
+  "label": "location",
+  "mode": "bm25",
+  "ids": [
+   "REV000595",
+   "REV000961",
+   "REV000507",
+   "REV000538",
+   "REV000028"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   0,
+   0
+  ],
+  "P5": 0.6,
+  "R5": 0.018518518518518517,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.7227265726449519,
+  "ms": 2.2529999987455085
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about convenient neighborhood?",
+  "label": "location",
+  "mode": "hybrid",
+  "ids": [
+   "REV000595",
+   "REV000064",
+   "REV000946",
+   "REV000399",
+   "REV000696"
+  ],
+  "rel": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.006172839506172839,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.3391602052736161,
+  "ms": 4.90640000498388
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about convenient neighborhood?",
+  "label": "location",
+  "mode": "rerank",
+  "ids": [
+   "REV000064",
+   "REV000595",
+   "REV000696",
+   "REV000399",
+   "REV000096"
+  ],
+  "rel": [
+   0,
+   1,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.006172839506172839,
+  "MRR5": 0.5,
+  "hit5": 1,
+  "nDCG5": 0.21398626473452756,
+  "ms": 4.2360000079497695
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about swimming facilities?",
+  "label": "pool",
+  "mode": "semantic",
+  "ids": [
+   "REV000256",
+   "REV000795",
+   "REV000600",
+   "REV000585",
+   "REV000445"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.916500005288981
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about swimming facilities?",
+  "label": "pool",
+  "mode": "bm25",
+  "ids": [
+   "REV000214",
+   "REV000261",
+   "REV000290",
+   "REV000693",
+   "REV000765"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.1718999923905358
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about swimming facilities?",
+  "label": "pool",
+  "mode": "hybrid",
+  "ids": [
+   "REV000256",
+   "REV000795",
+   "REV000765",
+   "REV000222",
+   "REV000298"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.046300004119985
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about swimming facilities?",
+  "label": "pool",
+  "mode": "rerank",
+  "ids": [
+   "REV000256",
+   "REV000795",
+   "REV000765",
+   "REV000298",
+   "REV000222"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.7081000045873225
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about crowded pool?",
+  "label": "pool",
+  "mode": "semantic",
+  "ids": [
+   "REV000345",
+   "REV000659",
+   "REV000692",
+   "REV000440",
+   "REV000354"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.6766999983228743
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about crowded pool?",
+  "label": "pool",
+  "mode": "bm25",
+  "ids": [
+   "REV000214",
+   "REV000803",
+   "REV000210",
+   "REV000256",
+   "REV000345"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 1.9547999982023612
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about crowded pool?",
+  "label": "pool",
+  "mode": "hybrid",
+  "ids": [
+   "REV000345",
+   "REV000659",
+   "REV000256",
+   "REV000529",
+   "REV000692"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.155000002356246
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about crowded pool?",
+  "label": "pool",
+  "mode": "rerank",
+  "ids": [
+   "REV000345",
+   "REV000659",
+   "REV000256",
+   "REV000692",
+   "REV000529"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.8534999950788915
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about water in the pool?",
+  "label": "pool",
+  "mode": "semantic",
+  "ids": [
+   "REV000354",
+   "REV000440",
+   "REV000461",
+   "REV000497",
+   "REV000681"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.2828000005101785
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about water in the pool?",
+  "label": "pool",
+  "mode": "bm25",
+  "ids": [
+   "REV000326",
+   "REV000429",
+   "REV000658",
+   "REV000061",
+   "REV000214"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.423999991151504
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about water in the pool?",
+  "label": "pool",
+  "mode": "hybrid",
+  "ids": [
+   "REV000440",
+   "REV000137",
+   "REV000354",
+   "REV000658",
+   "REV000166"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.695100011304021
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about water in the pool?",
+  "label": "pool",
+  "mode": "rerank",
+  "ids": [
+   "REV000354",
+   "REV000440",
+   "REV000137",
+   "REV000166",
+   "REV000497"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.0932999982032925
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about outdoor swim?",
+  "label": "pool",
+  "mode": "semantic",
+  "ids": [
+   "REV000746",
+   "REV000461",
+   "REV000681",
+   "REV000158",
+   "REV000935"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.943399991840124
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about outdoor swim?",
+  "label": "pool",
+  "mode": "bm25",
+  "ids": [],
+  "rel": [],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 0.20750000840052962
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about outdoor swim?",
+  "label": "pool",
+  "mode": "hybrid",
+  "ids": [
+   "REV000746",
+   "REV000461",
+   "REV000681",
+   "REV000158",
+   "REV000935"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.252900009509176
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about outdoor swim?",
+  "label": "pool",
+  "mode": "rerank",
+  "ids": [
+   "REV000746",
+   "REV000461",
+   "REV000681",
+   "REV000158",
+   "REV000935"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.032467532467532464,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.187400005524978
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about loud neighbors?",
+  "label": "noise",
+  "mode": "semantic",
+  "ids": [
+   "REV000903",
+   "REV000067",
+   "REV000758",
+   "REV000491",
+   "REV000779"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.3880000011995435
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about loud neighbors?",
+  "label": "noise",
+  "mode": "bm25",
+  "ids": [
+   "REV000630",
+   "REV000084",
+   "REV000645",
+   "REV000803",
+   "REV000879"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.0853000023635104
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about loud neighbors?",
+  "label": "noise",
+  "mode": "hybrid",
+  "ids": [
+   "REV000948",
+   "REV000271",
+   "REV000199",
+   "REV000155",
+   "REV000645"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.370099995867349
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about loud neighbors?",
+  "label": "noise",
+  "mode": "rerank",
+  "ids": [
+   "REV000199",
+   "REV000271",
+   "REV000948",
+   "REV000155",
+   "REV000645"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.57680000201799
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about quiet at night?",
+  "label": "noise",
+  "mode": "semantic",
+  "ids": [
+   "REV000179",
+   "REV000105",
+   "REV000079",
+   "REV000903",
+   "REV000259"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.006199993658811
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about quiet at night?",
+  "label": "noise",
+  "mode": "bm25",
+  "ids": [
+   "REV000517",
+   "REV000179",
+   "REV000187",
+   "REV000320",
+   "REV000625"
+  ],
+  "rel": [
+   0,
+   1,
+   1,
+   0,
+   1
+  ],
+  "P5": 0.6,
+  "R5": 0.018072289156626505,
+  "MRR5": 0.5,
+  "hit5": 1,
+  "nDCG5": 0.5147714448836774,
+  "ms": 2.8547999972943217
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about quiet at night?",
+  "label": "noise",
+  "mode": "hybrid",
+  "ids": [
+   "REV000179",
+   "REV000903",
+   "REV000625",
+   "REV000227",
+   "REV000655"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "P5": 0.8,
+  "R5": 0.024096385542168676,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.8539316501572937,
+  "ms": 5.1925000007031485
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about quiet at night?",
+  "label": "noise",
+  "mode": "rerank",
+  "ids": [
+   "REV000179",
+   "REV000903",
+   "REV000625",
+   "REV000655",
+   "REV000105"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.4462999978568405
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about street sound?",
+  "label": "noise",
+  "mode": "semantic",
+  "ids": [
+   "REV000179",
+   "REV000144",
+   "REV000941",
+   "REV000156",
+   "REV000748"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.033599998569116
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about street sound?",
+  "label": "noise",
+  "mode": "bm25",
+  "ids": [
+   "REV000630",
+   "REV000655",
+   "REV000084",
+   "REV000645",
+   "REV000803"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.3854999928735197
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about street sound?",
+  "label": "noise",
+  "mode": "hybrid",
+  "ids": [
+   "REV000179",
+   "REV000072",
+   "REV000144",
+   "REV000645",
+   "REV000105"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.6181000070646405
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about street sound?",
+  "label": "noise",
+  "mode": "rerank",
+  "ids": [
+   "REV000179",
+   "REV000144",
+   "REV000072",
+   "REV000748",
+   "REV000199"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.14860000112094
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about sleep disturbance?",
+  "label": "noise",
+  "mode": "semantic",
+  "ids": [
+   "REV000645",
+   "REV000199",
+   "REV000779",
+   "REV000721",
+   "REV000948"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.6080000136280432
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about sleep disturbance?",
+  "label": "noise",
+  "mode": "bm25",
+  "ids": [
+   "REV000630",
+   "REV000084",
+   "REV000645",
+   "REV000803",
+   "REV000879"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 1.314200009801425
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about sleep disturbance?",
+  "label": "noise",
+  "mode": "hybrid",
+  "ids": [
+   "REV000645",
+   "REV000948",
+   "REV000245",
+   "REV000199",
+   "REV000721"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.130299992742948
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about sleep disturbance?",
+  "label": "noise",
+  "mode": "rerank",
+  "ids": [
+   "REV000645",
+   "REV000199",
+   "REV000948",
+   "REV000721",
+   "REV000245"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 10.229399995296262
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about car park?",
+  "label": "parking",
+  "mode": "semantic",
+  "ids": [
+   "REV000940",
+   "REV000941",
+   "REV000399",
+   "REV000027",
+   "REV000411"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.572100006043911
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about car park?",
+  "label": "parking",
+  "mode": "bm25",
+  "ids": [
+   "REV000678",
+   "REV000358",
+   "REV000044",
+   "REV000080",
+   "REV000229"
+  ],
+  "rel": [
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.006024096385542169,
+  "MRR5": 0.3333333333333333,
+  "hit5": 1,
+  "nDCG5": 0.16958010263680806,
+  "ms": 1.1222000030102208
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about car park?",
+  "label": "parking",
+  "mode": "hybrid",
+  "ids": [
+   "REV000044",
+   "REV000770",
+   "REV000285",
+   "REV000229",
+   "REV000491"
+  ],
+  "rel": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.006024096385542169,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.3391602052736161,
+  "ms": 6.09900000563357
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about car park?",
+  "label": "parking",
+  "mode": "rerank",
+  "ids": [
+   "REV000044",
+   "REV000770",
+   "REV000285",
+   "REV000229",
+   "REV000491"
+  ],
+  "rel": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.006024096385542169,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.3391602052736161,
+  "ms": 5.559400000493042
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about space for my vehicle?",
+  "label": "parking",
+  "mode": "semantic",
+  "ids": [
+   "REV000940",
+   "REV000707",
+   "REV000096",
+   "REV000491",
+   "REV000706"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "P5": 0.8,
+  "R5": 0.024096385542168676,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.8539316501572937,
+  "ms": 5.22629999613855
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about space for my vehicle?",
+  "label": "parking",
+  "mode": "bm25",
+  "ids": [
+   "REV000261",
+   "REV000563",
+   "REV000415",
+   "REV000555",
+   "REV000044"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 1.9835999992210418
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about space for my vehicle?",
+  "label": "parking",
+  "mode": "hybrid",
+  "ids": [
+   "REV000044",
+   "REV000371",
+   "REV000555",
+   "REV000546",
+   "REV000232"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.94420000561513
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about space for my vehicle?",
+  "label": "parking",
+  "mode": "rerank",
+  "ids": [
+   "REV000044",
+   "REV000371",
+   "REV000546",
+   "REV000232",
+   "REV000555"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.666799988830462
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about parking fees?",
+  "label": "parking",
+  "mode": "semantic",
+  "ids": [
+   "REV000477",
+   "REV000812",
+   "REV000727",
+   "REV000049",
+   "REV000312"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.826100000878796
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about parking fees?",
+  "label": "parking",
+  "mode": "bm25",
+  "ids": [
+   "REV000679",
+   "REV000084",
+   "REV000477",
+   "REV000812",
+   "REV000004"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.054099997621961
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about parking fees?",
+  "label": "parking",
+  "mode": "hybrid",
+  "ids": [
+   "REV000477",
+   "REV000812",
+   "REV000727",
+   "REV000312",
+   "REV000004"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.8872000004630536
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about parking fees?",
+  "label": "parking",
+  "mode": "rerank",
+  "ids": [
+   "REV000477",
+   "REV000812",
+   "REV000727",
+   "REV000049",
+   "REV000312"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.371300005004741
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about garage access?",
+  "label": "parking",
+  "mode": "semantic",
+  "ids": [
+   "REV000411",
+   "REV000940",
+   "REV000706",
+   "REV000391",
+   "REV000650"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.5825999948428944
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about garage access?",
+  "label": "parking",
+  "mode": "bm25",
+  "ids": [],
+  "rel": [],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 0.17179999849759042
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about garage access?",
+  "label": "parking",
+  "mode": "hybrid",
+  "ids": [
+   "REV000411",
+   "REV000940",
+   "REV000706",
+   "REV000391",
+   "REV000650"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.232100007357076
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about garage access?",
+  "label": "parking",
+  "mode": "rerank",
+  "ids": [
+   "REV000411",
+   "REV000940",
+   "REV000706",
+   "REV000391",
+   "REV000650"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.579199991188943
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about room temperature?",
+  "label": "air_conditioning",
+  "mode": "semantic",
+  "ids": [
+   "REV000984",
+   "REV000172",
+   "REV000360",
+   "REV000294",
+   "REV000604"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.761200001463294
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about room temperature?",
+  "label": "air_conditioning",
+  "mode": "bm25",
+  "ids": [
+   "REV000517",
+   "REV000281",
+   "REV000037",
+   "REV000129",
+   "REV000320"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.892799995606765
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about room temperature?",
+  "label": "air_conditioning",
+  "mode": "hybrid",
+  "ids": [
+   "REV000129",
+   "REV000281",
+   "REV000360",
+   "REV000932",
+   "REV000041"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.351400002837181
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about room temperature?",
+  "label": "air_conditioning",
+  "mode": "rerank",
+  "ids": [
+   "REV000360",
+   "REV000129",
+   "REV000281",
+   "REV000041",
+   "REV000932"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.430700006196275
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about air conditioning?",
+  "label": "air_conditioning",
+  "mode": "semantic",
+  "ids": [
+   "REV000305",
+   "REV000087",
+   "REV000172",
+   "REV000439",
+   "REV000499"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.413999995449558
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about air conditioning?",
+  "label": "air_conditioning",
+  "mode": "bm25",
+  "ids": [
+   "REV000305",
+   "REV000268",
+   "REV000630",
+   "REV000056",
+   "REV000150"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.5785000034375116
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about air conditioning?",
+  "label": "air_conditioning",
+  "mode": "hybrid",
+  "ids": [
+   "REV000305",
+   "REV000087",
+   "REV000172",
+   "REV000499",
+   "REV000505"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.254899995634332
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about air conditioning?",
+  "label": "air_conditioning",
+  "mode": "rerank",
+  "ids": [
+   "REV000305",
+   "REV000087",
+   "REV000172",
+   "REV000439",
+   "REV000499"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.428999993251637
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about AC cooling?",
+  "label": "air_conditioning",
+  "mode": "semantic",
+  "ids": [
+   "REV000087",
+   "REV000305",
+   "REV000172",
+   "REV000499",
+   "REV000992"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.03139999252744
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about AC cooling?",
+  "label": "air_conditioning",
+  "mode": "bm25",
+  "ids": [],
+  "rel": [],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 0.15500000154133886
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about AC cooling?",
+  "label": "air_conditioning",
+  "mode": "hybrid",
+  "ids": [
+   "REV000087",
+   "REV000305",
+   "REV000172",
+   "REV000499",
+   "REV000992"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.540899997460656
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about AC cooling?",
+  "label": "air_conditioning",
+  "mode": "rerank",
+  "ids": [
+   "REV000087",
+   "REV000305",
+   "REV000172",
+   "REV000499",
+   "REV000992"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.351699997438118
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about too hot inside?",
+  "label": "air_conditioning",
+  "mode": "semantic",
+  "ids": [
+   "REV000984",
+   "REV000604",
+   "REV000582",
+   "REV000294",
+   "REV000172"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.455700003542006
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about too hot inside?",
+  "label": "air_conditioning",
+  "mode": "bm25",
+  "ids": [
+   "REV000172",
+   "REV000819",
+   "REV000907",
+   "REV000939",
+   "REV000905"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 1.8042000010609627
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about too hot inside?",
+  "label": "air_conditioning",
+  "mode": "hybrid",
+  "ids": [
+   "REV000172",
+   "REV000939",
+   "REV000692",
+   "REV000819",
+   "REV000907"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.512800005613826
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about too hot inside?",
+  "label": "air_conditioning",
+  "mode": "rerank",
+  "ids": [
+   "REV000172",
+   "REV000984",
+   "REV000604",
+   "REV000582",
+   "REV000294"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03125,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.8186000019777566
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about arrival process?",
+  "label": "check_in",
+  "mode": "semantic",
+  "ids": [
+   "REV000989",
+   "REV000641",
+   "REV000332",
+   "REV000979",
+   "REV000977"
+  ],
+  "rel": [
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "P5": 0.8,
+  "R5": 0.02666666666666667,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.830419897363192,
+  "ms": 3.6480999988270923
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about arrival process?",
+  "label": "check_in",
+  "mode": "bm25",
+  "ids": [
+   "REV000850",
+   "REV000430",
+   "REV000548",
+   "REV000831",
+   "REV000541"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 1.5837999962968752
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about arrival process?",
+  "label": "check_in",
+  "mode": "hybrid",
+  "ids": [
+   "REV000757",
+   "REV000612",
+   "REV000430",
+   "REV000356",
+   "REV000468"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.298999992897734
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about arrival process?",
+  "label": "check_in",
+  "mode": "rerank",
+  "ids": [
+   "REV000757",
+   "REV000612",
+   "REV000356",
+   "REV000827",
+   "REV000468"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.248099998221733
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about check in queue?",
+  "label": "check_in",
+  "mode": "semantic",
+  "ids": [
+   "REV000821",
+   "REV000955",
+   "REV000264",
+   "REV000651",
+   "REV000076"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.6594000121112913
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about check in queue?",
+  "label": "check_in",
+  "mode": "bm25",
+  "ids": [
+   "REV000441",
+   "REV000061",
+   "REV000214",
+   "REV000231",
+   "REV000817"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 1.6057000029832125
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about check in queue?",
+  "label": "check_in",
+  "mode": "hybrid",
+  "ids": [
+   "REV000887",
+   "REV000817",
+   "REV000076",
+   "REV000882",
+   "REV000151"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.264499992132187
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about check in queue?",
+  "label": "check_in",
+  "mode": "rerank",
+  "ids": [
+   "REV000821",
+   "REV000955",
+   "REV000887",
+   "REV000264",
+   "REV000076"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.0380999998888
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about reception delays?",
+  "label": "check_in",
+  "mode": "semantic",
+  "ids": [
+   "REV000135",
+   "REV000988",
+   "REV000957",
+   "REV000081",
+   "REV000287"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.799300000537187
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about reception delays?",
+  "label": "check_in",
+  "mode": "bm25",
+  "ids": [
+   "REV000514",
+   "REV000538",
+   "REV000194",
+   "REV000435",
+   "REV000554"
+  ],
+  "rel": [
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "P5": 0.2,
+  "R5": 0.006666666666666667,
+  "MRR5": 0.2,
+  "hit5": 1,
+  "nDCG5": 0.13120507751234178,
+  "ms": 1.7589000053703785
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about reception delays?",
+  "label": "check_in",
+  "mode": "hybrid",
+  "ids": [
+   "REV000988",
+   "REV000549",
+   "REV000538",
+   "REV000112",
+   "REV000554"
+  ],
+  "rel": [
+   1,
+   1,
+   0,
+   1,
+   1
+  ],
+  "P5": 0.8,
+  "R5": 0.02666666666666667,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.830419897363192,
+  "ms": 5.128099990542978
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about reception delays?",
+  "label": "check_in",
+  "mode": "rerank",
+  "ids": [
+   "REV000988",
+   "REV000957",
+   "REV000549",
+   "REV000081",
+   "REV000112"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.352599993580952
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about waiting for keys?",
+  "label": "check_in",
+  "mode": "semantic",
+  "ids": [
+   "REV000307",
+   "REV000540",
+   "REV000701",
+   "REV000411",
+   "REV000989"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "P5": 0.8,
+  "R5": 0.02666666666666667,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.8539316501572937,
+  "ms": 4.561599998851307
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about waiting for keys?",
+  "label": "check_in",
+  "mode": "bm25",
+  "ids": [
+   "REV000693",
+   "REV000135",
+   "REV000509",
+   "REV000008",
+   "REV000694"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 1.5626999957021326
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about waiting for keys?",
+  "label": "check_in",
+  "mode": "hybrid",
+  "ids": [
+   "REV000989",
+   "REV000135",
+   "REV000641",
+   "REV000701",
+   "REV000977"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.5714999976335093
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about waiting for keys?",
+  "label": "check_in",
+  "mode": "rerank",
+  "ids": [
+   "REV000989",
+   "REV000701",
+   "REV000641",
+   "REV000977",
+   "REV000135"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03333333333333333,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.305599999497645
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about room size?",
+  "label": "room",
+  "mode": "semantic",
+  "ids": [
+   "REV000172",
+   "REV000294",
+   "REV000984",
+   "REV000877",
+   "REV000857"
+  ],
+  "rel": [
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "P5": 0.6,
+  "R5": 0.0189873417721519,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.6164336326286644,
+  "ms": 3.3513000089442357
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about room size?",
+  "label": "room",
+  "mode": "bm25",
+  "ids": [
+   "REV000281",
+   "REV000037",
+   "REV000129",
+   "REV000172",
+   "REV000101"
+  ],
+  "rel": [
+   1,
+   1,
+   0,
+   1,
+   0
+  ],
+  "P5": 0.6,
+  "R5": 0.0189873417721519,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.6992148198508501,
+  "ms": 2.780700000585057
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about room size?",
+  "label": "room",
+  "mode": "hybrid",
+  "ids": [
+   "REV000172",
+   "REV000294",
+   "REV000281",
+   "REV000052",
+   "REV000857"
+  ],
+  "rel": [
+   1,
+   0,
+   1,
+   1,
+   1
+  ],
+  "P5": 0.8,
+  "R5": 0.02531645569620253,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.7860137352654724,
+  "ms": 5.389700003433973
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about room size?",
+  "label": "room",
+  "mode": "rerank",
+  "ids": [
+   "REV000172",
+   "REV000294",
+   "REV000984",
+   "REV000052",
+   "REV000857"
+  ],
+  "rel": [
+   1,
+   0,
+   0,
+   1,
+   1
+  ],
+  "P5": 0.6,
+  "R5": 0.0189873417721519,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.6164336326286644,
+  "ms": 5.861500001628883
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about comfortable bed?",
+  "label": "room",
+  "mode": "semantic",
+  "ids": [
+   "REV000881",
+   "REV000877",
+   "REV000263",
+   "REV000657",
+   "REV000259"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.2572999955154955
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about comfortable bed?",
+  "label": "room",
+  "mode": "bm25",
+  "ids": [
+   "REV000657",
+   "REV000881",
+   "REV000222",
+   "REV000877",
+   "REV000259"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.236800006357953
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about comfortable bed?",
+  "label": "room",
+  "mode": "hybrid",
+  "ids": [
+   "REV000881",
+   "REV000657",
+   "REV000877",
+   "REV000259",
+   "REV000263"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.786899997270666
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about comfortable bed?",
+  "label": "room",
+  "mode": "rerank",
+  "ids": [
+   "REV000881",
+   "REV000657",
+   "REV000877",
+   "REV000263",
+   "REV000259"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.390999998780899
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about bedroom furniture?",
+  "label": "room",
+  "mode": "semantic",
+  "ids": [
+   "REV000310",
+   "REV000877",
+   "REV000294",
+   "REV000918",
+   "REV000749"
+  ],
+  "rel": [
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "P5": 0.4,
+  "R5": 0.012658227848101266,
+  "MRR5": 0.5,
+  "hit5": 1,
+  "nDCG5": 0.36005461457723403,
+  "ms": 3.6159000010229647
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about bedroom furniture?",
+  "label": "room",
+  "mode": "bm25",
+  "ids": [],
+  "rel": [],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 0.13549999857787043
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about bedroom furniture?",
+  "label": "room",
+  "mode": "hybrid",
+  "ids": [
+   "REV000310",
+   "REV000877",
+   "REV000294",
+   "REV000918",
+   "REV000749"
+  ],
+  "rel": [
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "P5": 0.4,
+  "R5": 0.012658227848101266,
+  "MRR5": 0.5,
+  "hit5": 1,
+  "nDCG5": 0.36005461457723403,
+  "ms": 3.7354999949457124
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about bedroom furniture?",
+  "label": "room",
+  "mode": "rerank",
+  "ids": [
+   "REV000310",
+   "REV000877",
+   "REV000294",
+   "REV000918",
+   "REV000749"
+  ],
+  "rel": [
+   0,
+   1,
+   0,
+   1,
+   0
+  ],
+  "P5": 0.4,
+  "R5": 0.012658227848101266,
+  "MRR5": 0.5,
+  "hit5": 1,
+  "nDCG5": 0.36005461457723403,
+  "ms": 4.338399987318553
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about spacious suite?",
+  "label": "room",
+  "mode": "semantic",
+  "ids": [
+   "REV000768",
+   "REV000965",
+   "REV000064",
+   "REV000719",
+   "REV000201"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.485199999180622
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about spacious suite?",
+  "label": "room",
+  "mode": "bm25",
+  "ids": [
+   "REV000018",
+   "REV000532",
+   "REV000930",
+   "REV000179",
+   "REV000663"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.3212999949464574
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about spacious suite?",
+  "label": "room",
+  "mode": "hybrid",
+  "ids": [
+   "REV000719",
+   "REV000134",
+   "REV000930",
+   "REV000965",
+   "REV000207"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.9526999898953363
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about spacious suite?",
+  "label": "room",
+  "mode": "rerank",
+  "ids": [
+   "REV000719",
+   "REV000768",
+   "REV000965",
+   "REV000134",
+   "REV000201"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.03164556962025317,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.363999996916391
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about worth the price?",
+  "label": "value",
+  "mode": "semantic",
+  "ids": [
+   "REV000419",
+   "REV000307",
+   "REV000597",
+   "REV000204",
+   "REV000058"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.586900002323091
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about worth the price?",
+  "label": "value",
+  "mode": "bm25",
+  "ids": [
+   "REV000150",
+   "REV000328",
+   "REV000017",
+   "REV000745",
+   "REV000994"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 2.1945000044070184
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about worth the price?",
+  "label": "value",
+  "mode": "hybrid",
+  "ids": [
+   "REV000176",
+   "REV000597",
+   "REV000161",
+   "REV000419",
+   "REV000844"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 6.472799999755807
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about worth the price?",
+  "label": "value",
+  "mode": "rerank",
+  "ids": [
+   "REV000419",
+   "REV000176",
+   "REV000597",
+   "REV000204",
+   "REV000844"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 6.139999997685663
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about extra charges?",
+  "label": "value",
+  "mode": "semantic",
+  "ids": [
+   "REV000477",
+   "REV000890",
+   "REV000972",
+   "REV000791",
+   "REV000974"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.3386999857611954
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about extra charges?",
+  "label": "value",
+  "mode": "bm25",
+  "ids": [
+   "REV000974",
+   "REV000477",
+   "REV000624",
+   "REV000764",
+   "REV000791"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 1.501899998402223
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about extra charges?",
+  "label": "value",
+  "mode": "hybrid",
+  "ids": [
+   "REV000477",
+   "REV000974",
+   "REV000791",
+   "REV000890",
+   "REV000572"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.951699996832758
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about extra charges?",
+  "label": "value",
+  "mode": "rerank",
+  "ids": [
+   "REV000477",
+   "REV000890",
+   "REV000974",
+   "REV000791",
+   "REV000972"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.212699994444847
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about overpriced stay?",
+  "label": "value",
+  "mode": "semantic",
+  "ids": [
+   "REV000534",
+   "REV000972",
+   "REV000310",
+   "REV000294",
+   "REV000689"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.647399997338653
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about overpriced stay?",
+  "label": "value",
+  "mode": "bm25",
+  "ids": [
+   "REV000659",
+   "REV000310",
+   "REV000529",
+   "REV000807",
+   "REV000294"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.177200007485226
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about overpriced stay?",
+  "label": "value",
+  "mode": "hybrid",
+  "ids": [
+   "REV000310",
+   "REV000294",
+   "REV000534",
+   "REV000077",
+   "REV000659"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 6.135100004030392
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about overpriced stay?",
+  "label": "value",
+  "mode": "rerank",
+  "ids": [
+   "REV000310",
+   "REV000294",
+   "REV000659",
+   "REV000529",
+   "REV000807"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 6.90049999684561
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about cost versus quality?",
+  "label": "value",
+  "mode": "semantic",
+  "ids": [
+   "REV000123",
+   "REV000307",
+   "REV000844",
+   "REV000419",
+   "REV000263"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 11.41500000085216
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about cost versus quality?",
+  "label": "value",
+  "mode": "bm25",
+  "ids": [
+   "REV000123",
+   "REV000645",
+   "REV000930",
+   "REV000020",
+   "REV000311"
+  ],
+  "rel": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P5": 0.2,
+  "R5": 0.005952380952380952,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.3391602052736161,
+  "ms": 3.2432000007247552
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about cost versus quality?",
+  "label": "value",
+  "mode": "hybrid",
+  "ids": [
+   "REV000123",
+   "REV000832",
+   "REV000319",
+   "REV000263",
+   "REV000844"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 7.578699995065108
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about cost versus quality?",
+  "label": "value",
+  "mode": "rerank",
+  "ids": [
+   "REV000123",
+   "REV000307",
+   "REV000844",
+   "REV000263",
+   "REV000832"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.02976190476190476,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 7.180000000516884
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about internet connection?",
+  "label": "wifi",
+  "mode": "semantic",
+  "ids": [
+   "REV000187",
+   "REV000472",
+   "REV000810",
+   "REV000182",
+   "REV000444"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.942799994954839
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about internet connection?",
+  "label": "wifi",
+  "mode": "bm25",
+  "ids": [
+   "REV000133",
+   "REV000187",
+   "REV000321",
+   "REV000472",
+   "REV000810"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.34930001210887
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about internet connection?",
+  "label": "wifi",
+  "mode": "hybrid",
+  "ids": [
+   "REV000187",
+   "REV000472",
+   "REV000810",
+   "REV000133",
+   "REV000072"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.8169999974779785
+ },
+ {
+  "split": "dev",
+  "q": "What did guests say about internet connection?",
+  "label": "wifi",
+  "mode": "rerank",
+  "ids": [
+   "REV000187",
+   "REV000472",
+   "REV000810",
+   "REV000133",
+   "REV000182"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 7.499100000131875
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about wireless network?",
+  "label": "wifi",
+  "mode": "semantic",
+  "ids": [
+   "REV000511",
+   "REV000625",
+   "REV000187",
+   "REV000919",
+   "REV000125"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.729800002882257
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about wireless network?",
+  "label": "wifi",
+  "mode": "bm25",
+  "ids": [
+   "REV000152",
+   "REV000164",
+   "REV000887",
+   "REV000899",
+   "REV000911"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.1872999970801175
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about wireless network?",
+  "label": "wifi",
+  "mode": "hybrid",
+  "ids": [
+   "REV000135",
+   "REV000988",
+   "REV000779",
+   "REV000887",
+   "REV000164"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.368900005123578
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about wireless network?",
+  "label": "wifi",
+  "mode": "rerank",
+  "ids": [
+   "REV000135",
+   "REV000779",
+   "REV000988",
+   "REV000887",
+   "REV000650"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.159399996045977
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about wifi speed?",
+  "label": "wifi",
+  "mode": "semantic",
+  "ids": [
+   "REV000187",
+   "REV000511",
+   "REV000919",
+   "REV000191",
+   "REV000287"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.1009999986272305
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about wifi speed?",
+  "label": "wifi",
+  "mode": "bm25",
+  "ids": [
+   "REV000187",
+   "REV000321",
+   "REV000776",
+   "REV000614",
+   "REV000954"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 1.232099995831959
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about wifi speed?",
+  "label": "wifi",
+  "mode": "hybrid",
+  "ids": [
+   "REV000187",
+   "REV000410",
+   "REV000954",
+   "REV000776",
+   "REV000395"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.730399992899038
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about wifi speed?",
+  "label": "wifi",
+  "mode": "rerank",
+  "ids": [
+   "REV000187",
+   "REV000410",
+   "REV000954",
+   "REV000776",
+   "REV000395"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.0900000060210004
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about online access?",
+  "label": "wifi",
+  "mode": "semantic",
+  "ids": [
+   "REV000252",
+   "REV000810",
+   "REV000779",
+   "REV000187",
+   "REV000790"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 8.192900000722148
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about online access?",
+  "label": "wifi",
+  "mode": "bm25",
+  "ids": [],
+  "rel": [],
+  "P5": 0.0,
+  "R5": 0.0,
+  "MRR5": 0,
+  "hit5": 0,
+  "nDCG5": 0.0,
+  "ms": 0.25350000942125916
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about online access?",
+  "label": "wifi",
+  "mode": "hybrid",
+  "ids": [
+   "REV000252",
+   "REV000810",
+   "REV000779",
+   "REV000187",
+   "REV000790"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 5.83819999883417
+ },
+ {
+  "split": "test",
+  "q": "What did guests say about online access?",
+  "label": "wifi",
+  "mode": "rerank",
+  "ids": [
+   "REV000252",
+   "REV000810",
+   "REV000779",
+   "REV000187",
+   "REV000790"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.311800003051758
+ },
+ {
+  "split": "test",
+  "q": "Could guests sleep despite traffic and noisy neighbors?",
+  "label": "noise",
+  "mode": "semantic",
+  "ids": [
+   "REV000981",
+   "REV000779",
+   "REV000721",
+   "REV000948",
+   "REV000229"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.2513000041944906
+ },
+ {
+  "split": "test",
+  "q": "Could guests sleep despite traffic and noisy neighbors?",
+  "label": "noise",
+  "mode": "bm25",
+  "ids": [
+   "REV000943",
+   "REV000630",
+   "REV000084",
+   "REV000853",
+   "REV000187"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   0,
+   1
+  ],
+  "P5": 0.8,
+  "R5": 0.024096385542168676,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 0.8539316501572937,
+  "ms": 2.261400004499592
+ },
+ {
+  "split": "test",
+  "q": "Could guests sleep despite traffic and noisy neighbors?",
+  "label": "noise",
+  "mode": "hybrid",
+  "ids": [
+   "REV000948",
+   "REV000625",
+   "REV000981",
+   "REV000645",
+   "REV000803"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.107000000658445
+ },
+ {
+  "split": "test",
+  "q": "Could guests sleep despite traffic and noisy neighbors?",
+  "label": "noise",
+  "mode": "rerank",
+  "ids": [
+   "REV000981",
+   "REV000948",
+   "REV000625",
+   "REV000721",
+   "REV000779"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.030120481927710843,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.613400000380352
+ },
+ {
+  "split": "test",
+  "q": "Could I work online using the hotel internet?",
+  "label": "wifi",
+  "mode": "semantic",
+  "ids": [
+   "REV000593",
+   "REV000466",
+   "REV000113",
+   "REV000068",
+   "REV000468"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.4583999949973077
+ },
+ {
+  "split": "test",
+  "q": "Could I work online using the hotel internet?",
+  "label": "wifi",
+  "mode": "bm25",
+  "ids": [
+   "REV000187",
+   "REV000321",
+   "REV000776",
+   "REV000614",
+   "REV000954"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 3.1045999930938706
+ },
+ {
+  "split": "test",
+  "q": "Could I work online using the hotel internet?",
+  "label": "wifi",
+  "mode": "hybrid",
+  "ids": [
+   "REV000054",
+   "REV000078",
+   "REV000068",
+   "REV000763",
+   "REV000187"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.728200001409277
+ },
+ {
+  "split": "test",
+  "q": "Could I work online using the hotel internet?",
+  "label": "wifi",
+  "mode": "rerank",
+  "ids": [
+   "REV000054",
+   "REV000187",
+   "REV000763",
+   "REV000593",
+   "REV000068"
+  ],
+  "rel": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "P5": 1.0,
+  "R5": 0.028089887640449437,
+  "MRR5": 1.0,
+  "hit5": 1,
+  "nDCG5": 1.0,
+  "ms": 4.218699992634356
+ }
+]

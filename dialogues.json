@@ -1,0 +1,343 @@
+[
+  {
+    "q": "How to filter results in CloudMind?",
+    "target": "CM1",
+    "found": "CM1",
+    "ok": true,
+    "answer": "[CM1] CloudMind \u2022 recherche \u2022 How to filter results and select a hotel? Filtrer les avis par h\u00f4tel, sentiment ou cat\u00e9gorie. Dans la barre lat\u00e9rale, choisissez un \u00e9tablissement puis un th\u00e8me principal. Les filtres se cumulent. Relancez la question apr\u00e8s chaque modification.",
+    "status": "Extraits",
+    "kind": "Documentation",
+    "hits": [
+      {
+        "review_id": "CM1",
+        "hotel_name": "CloudMind \u2022 recherche",
+        "body": "How to filter results and select a hotel? Filtrer les avis par h\u00f4tel, sentiment ou cat\u00e9gorie. Dans la barre lat\u00e9rale, choisissez un \u00e9tablissement puis un th\u00e8me principal. Les filtres se cumulent. Relancez la question apr\u00e8s chaque modification.",
+        "url": "",
+        "score": 0.5850493058562278
+      }
+    ],
+    "context": "[CM1] CloudMind \u2022 recherche \u2022 How to filter results and select a hotel? Filtrer les avis par h\u00f4tel, sentiment ou cat\u00e9gorie. Dans la barre lat\u00e9rale, choisissez un \u00e9tablissement puis un th\u00e8me principal. Les filtres se cumulent. Relancez la question apr\u00e8s chaque modification.",
+    "score": 0.585,
+    "filters": {},
+    "query": "how to filter results in cloudmind?",
+    "retrieval_ms": 71,
+    "ms": 71,
+    "escalate": false
+  },
+  {
+    "q": "CloudMind empty results",
+    "target": "CM2",
+    "found": "CM2",
+    "ok": true,
+    "answer": "[CM2] CloudMind \u2022 d\u00e9pannage \u2022 Why are search results empty? Aucun r\u00e9sultat, recherche vide. 1. R\u00e9initialisez les filtres. 2. Essayez une question en anglais. 3. Passez de BM25 \u00e0 semantic pour retrouver les synonymes.",
+    "status": "Extraits",
+    "kind": "Documentation",
+    "hits": [
+      {
+        "review_id": "CM2",
+        "hotel_name": "CloudMind \u2022 d\u00e9pannage",
+        "body": "Why are search results empty? Aucun r\u00e9sultat, recherche vide. 1. R\u00e9initialisez les filtres. 2. Essayez une question en anglais. 3. Passez de BM25 \u00e0 semantic pour retrouver les synonymes.",
+        "url": "",
+        "score": 0.4815400660037994
+      }
+    ],
+    "context": "[CM2] CloudMind \u2022 d\u00e9pannage \u2022 Why are search results empty? Aucun r\u00e9sultat, recherche vide. 1. R\u00e9initialisez les filtres. 2. Essayez une question en anglais. 3. Passez de BM25 \u00e0 semantic pour retrouver les synonymes.",
+    "score": 0.482,
+    "filters": {},
+    "query": "cloudmind empty results",
+    "retrieval_ms": 34,
+    "ms": 34,
+    "escalate": false
+  },
+  {
+    "q": "CloudMind resume indexing after a crash",
+    "target": "CM3",
+    "found": "CM3",
+    "ok": true,
+    "answer": "CloudMind resume indexing after a crash\n\n[CM3] CloudMind \u2022 index \u2022 How to resume indexing after a crash? Reprendre une indexation interrompue. Fermez le serveur puis relancez python engine.py 100000 dans le m\u00eame dossier. Conservez cache.db et 100000.db. Le dernier lot valid\u00e9 est repris automatiquement.",
+    "status": "Qwen \u2022 \u00e0 v\u00e9rifier",
+    "kind": "Documentation",
+    "hits": [
+      {
+        "review_id": "CM3",
+        "hotel_name": "CloudMind \u2022 index",
+        "body": "How to resume indexing after a crash? Reprendre une indexation interrompue. Fermez le serveur puis relancez python engine.py 100000 dans le m\u00eame dossier. Conservez cache.db et 100000.db. Le dernier lot valid\u00e9 est repris automatiquement.",
+        "url": "",
+        "score": 0.7469126224517821
+      }
+    ],
+    "context": "[CM3] CloudMind \u2022 index \u2022 How to resume indexing after a crash? Reprendre une indexation interrompue. Fermez le serveur puis relancez python engine.py 100000 dans le m\u00eame dossier. Conservez cache.db et 100000.db. Le dernier lot valid\u00e9 est repris automatiquement.",
+    "score": 0.747,
+    "filters": {},
+    "query": "cloudmind resume indexing after a crash",
+    "retrieval_ms": 35,
+    "ms": 7835,
+    "escalate": false
+  },
+  {
+    "q": "CloudMind confidence score",
+    "target": "CM4",
+    "found": "CM4",
+    "ok": true,
+    "answer": "[CM4] CloudMind \u2022 scores \u2022 How to interpret confidence scores? Le score de similarit\u00e9 cosinus mesure la proximit\u00e9 des textes. Il ne repr\u00e9sente pas une probabilit\u00e9 de v\u00e9rit\u00e9. Le rang initial pr\u00e9c\u00e8de le reclassement.",
+    "status": "Extraits",
+    "kind": "Documentation",
+    "hits": [
+      {
+        "review_id": "CM4",
+        "hotel_name": "CloudMind \u2022 scores",
+        "body": "How to interpret confidence scores? Le score de similarit\u00e9 cosinus mesure la proximit\u00e9 des textes. Il ne repr\u00e9sente pas une probabilit\u00e9 de v\u00e9rit\u00e9. Le rang initial pr\u00e9c\u00e8de le reclassement.",
+        "url": "",
+        "score": 0.6549510300159453
+      }
+    ],
+    "context": "[CM4] CloudMind \u2022 scores \u2022 How to interpret confidence scores? Le score de similarit\u00e9 cosinus mesure la proximit\u00e9 des textes. Il ne repr\u00e9sente pas une probabilit\u00e9 de v\u00e9rit\u00e9. Le rang initial pr\u00e9c\u00e8de le reclassement.",
+    "score": 0.655,
+    "filters": {},
+    "query": "cloudmind confidence score",
+    "retrieval_ms": 37,
+    "ms": 37,
+    "escalate": false
+  },
+  {
+    "q": "Are CloudMind reviews synthetic?",
+    "target": "CM5",
+    "found": "CM5",
+    "ok": true,
+    "answer": "[CM5] CloudMind \u2022 donn\u00e9es \u2022 Are these reviews real? Les donn\u00e9es sont-elles r\u00e9elles ? Le champ is_synthetic vaut 1 sur toutes les lignes. Les avis simul\u00e9s ne d\u00e9finissent aucune r\u00e8gle h\u00f4teli\u00e8re.",
+    "status": "Extraits",
+    "kind": "Documentation",
+    "hits": [
+      {
+        "review_id": "CM5",
+        "hotel_name": "CloudMind \u2022 donn\u00e9es",
+        "body": "Are these reviews real? Les donn\u00e9es sont-elles r\u00e9elles ? Le champ is_synthetic vaut 1 sur toutes les lignes. Les avis simul\u00e9s ne d\u00e9finissent aucune r\u00e8gle h\u00f4teli\u00e8re.",
+        "url": "",
+        "score": 0.3632578313350677
+      }
+    ],
+    "context": "[CM5] CloudMind \u2022 donn\u00e9es \u2022 Are these reviews real? Les donn\u00e9es sont-elles r\u00e9elles ? Le champ is_synthetic vaut 1 sur toutes les lignes. Les avis simul\u00e9s ne d\u00e9finissent aucune r\u00e8gle h\u00f4teli\u00e8re.",
+    "score": 0.363,
+    "filters": {},
+    "query": "are cloudmind reviews synthetic?",
+    "retrieval_ms": 39,
+    "ms": 39,
+    "escalate": false
+  },
+  {
+    "q": "CloudMind disable local language model",
+    "target": "CM6",
+    "found": "CM6",
+    "ok": true,
+    "answer": "[CM6] CloudMind \u2022 mod\u00e8le \u2022 How to disable the local language model? Pour d\u00e9sactiver la g\u00e9n\u00e9ration locale, d\u00e9cochez Qwen dans la barre lat\u00e9rale. La recherche affiche toujours les extraits.",
+    "status": "Extraits",
+    "kind": "Documentation",
+    "hits": [
+      {
+        "review_id": "CM6",
+        "hotel_name": "CloudMind \u2022 mod\u00e8le",
+        "body": "How to disable the local language model? Pour d\u00e9sactiver la g\u00e9n\u00e9ration locale, d\u00e9cochez Qwen dans la barre lat\u00e9rale. La recherche affiche toujours les extraits.",
+        "url": "",
+        "score": 0.7184098482131958
+      }
+    ],
+    "context": "[CM6] CloudMind \u2022 mod\u00e8le \u2022 How to disable the local language model? Pour d\u00e9sactiver la g\u00e9n\u00e9ration locale, d\u00e9cochez Qwen dans la barre lat\u00e9rale. La recherche affiche toujours les extraits.",
+    "score": 0.718,
+    "filters": {},
+    "query": "cloudmind disable local language model",
+    "retrieval_ms": 40,
+    "ms": 40,
+    "escalate": false
+  },
+  {
+    "q": "How to modify a direct Hilton reservation?",
+    "target": "H1",
+    "found": "H1",
+    "ok": true,
+    "answer": "[H1] Hilton Honors uniquement \u2022 How to modify a direct Hilton reservation? Modifier une r\u00e9servation Hilton directe. Ouvrez votre compte Hilton Honors, recherchez le s\u00e9jour puis choisissez View/edit. Pour un achat via un tiers, adressez-vous \u00e0 cet interm\u00e9diaire.",
+    "status": "Repli sur extraits \u2022 g\u00e9n\u00e9ration indisponible ou citations invalides",
+    "kind": "Documentation",
+    "hits": [
+      {
+        "review_id": "H1",
+        "hotel_name": "Hilton Honors uniquement",
+        "body": "How to modify a direct Hilton reservation? Modifier une r\u00e9servation Hilton directe. Ouvrez votre compte Hilton Honors, recherchez le s\u00e9jour puis choisissez View/edit. Pour un achat via un tiers, adressez-vous \u00e0 cet interm\u00e9diaire.",
+        "url": "https://www.hilton.com/en/help-center/reservations/how-to-change-your-reservation/",
+        "score": 0.8802998006343842
+      }
+    ],
+    "context": "[H1] Hilton Honors uniquement \u2022 How to modify a direct Hilton reservation? Modifier une r\u00e9servation Hilton directe. Ouvrez votre compte Hilton Honors, recherchez le s\u00e9jour puis choisissez View/edit. Pour un achat via un tiers, adressez-vous \u00e0 cet interm\u00e9diaire.",
+    "score": 0.88,
+    "filters": {},
+    "query": "how to modify a direct hilton reservation?",
+    "retrieval_ms": 57,
+    "ms": 1512,
+    "escalate": false
+  },
+  {
+    "q": "Hilton cancellation policy",
+    "target": "H2",
+    "found": "H2",
+    "ok": true,
+    "answer": "[H2] Hilton uniquement \u2022 What is Hilton cancellation policy? Annulation Hilton. V\u00e9rifiez les conditions dans votre confirmation. Contactez directement l\u2019\u00e9tablissement en cas de doute.",
+    "status": "Extraits",
+    "kind": "Documentation",
+    "hits": [
+      {
+        "review_id": "H2",
+        "hotel_name": "Hilton uniquement",
+        "body": "What is Hilton cancellation policy? Annulation Hilton. V\u00e9rifiez les conditions dans votre confirmation. Contactez directement l\u2019\u00e9tablissement en cas de doute.",
+        "url": "https://www.hilton.com/en/help-center/reservations/how-to-change-your-reservation/",
+        "score": 0.9009602516889572
+      }
+    ],
+    "context": "[H2] Hilton uniquement \u2022 What is Hilton cancellation policy? Annulation Hilton. V\u00e9rifiez les conditions dans votre confirmation. Contactez directement l\u2019\u00e9tablissement en cas de doute.",
+    "score": 0.901,
+    "filters": {},
+    "query": "hilton cancellation policy",
+    "retrieval_ms": 34,
+    "ms": 34,
+    "escalate": false
+  },
+  {
+    "q": "Chrome ERR_INTERNET_DISCONNECTED",
+    "target": "G1",
+    "found": "G1",
+    "ok": true,
+    "answer": "[G1] Google Chrome uniquement \u2022 Chrome ERR_INTERNET_DISCONNECTED error. Le navigateur indique une absence de connexion Internet sur l\u2019appareil.",
+    "status": "Extraits",
+    "kind": "Documentation",
+    "hits": [
+      {
+        "review_id": "G1",
+        "hotel_name": "Google Chrome uniquement",
+        "body": "Chrome ERR_INTERNET_DISCONNECTED error. Le navigateur indique une absence de connexion Internet sur l\u2019appareil.",
+        "url": "https://support.google.com/chrome/answer/95669?hl=en",
+        "score": 0.8596768140792846
+      }
+    ],
+    "context": "[G1] Google Chrome uniquement \u2022 Chrome ERR_INTERNET_DISCONNECTED error. Le navigateur indique une absence de connexion Internet sur l\u2019appareil.",
+    "score": 0.86,
+    "filters": {},
+    "query": "chrome err_internet_disconnected",
+    "retrieval_ms": 47,
+    "ms": 47,
+    "escalate": false
+  },
+  {
+    "q": "Chrome ERR_CONNECTION_TIMED_OUT",
+    "target": "G2",
+    "found": "G2",
+    "ok": true,
+    "answer": "[G2] Google Chrome uniquement \u2022 Chrome ERR_CONNECTION_TIMED_OUT error. Le d\u00e9lai de connexion est d\u00e9pass\u00e9. Une connexion lente ou une surcharge du site sont possibles.",
+    "status": "Extraits",
+    "kind": "Documentation",
+    "hits": [
+      {
+        "review_id": "G2",
+        "hotel_name": "Google Chrome uniquement",
+        "body": "Chrome ERR_CONNECTION_TIMED_OUT error. Le d\u00e9lai de connexion est d\u00e9pass\u00e9. Une connexion lente ou une surcharge du site sont possibles.",
+        "url": "https://support.google.com/chrome/answer/95669?hl=en",
+        "score": 0.8713207572698594
+      }
+    ],
+    "context": "[G2] Google Chrome uniquement \u2022 Chrome ERR_CONNECTION_TIMED_OUT error. Le d\u00e9lai de connexion est d\u00e9pass\u00e9. Une connexion lente ou une surcharge du site sont possibles.",
+    "score": 0.871,
+    "filters": {},
+    "query": "chrome err_connection_timed_out",
+    "retrieval_ms": 44,
+    "ms": 44,
+    "escalate": false
+  },
+  {
+    "q": "What is the cancellation policy?",
+    "target": null,
+    "found": null,
+    "ok": true,
+    "answer": "Informations insuffisantes. Contactez le support humain ou l\u2019\u00e9tablissement pour confirmation.",
+    "status": "Incertain",
+    "kind": "Avis simul\u00e9s",
+    "hits": [],
+    "context": "",
+    "score": 0.0,
+    "filters": {},
+    "query": "what is the cancellation policy?",
+    "retrieval_ms": 58,
+    "ms": 58,
+    "escalate": true
+  },
+  {
+    "q": "Can I modify my reservation?",
+    "target": null,
+    "found": null,
+    "ok": true,
+    "answer": "Informations insuffisantes. Contactez le support humain ou l\u2019\u00e9tablissement pour confirmation.",
+    "status": "Incertain",
+    "kind": "Avis simul\u00e9s",
+    "hits": [],
+    "context": "",
+    "score": 0.0,
+    "filters": {},
+    "query": "can i modify my reservation?",
+    "retrieval_ms": 68,
+    "ms": 68,
+    "escalate": true
+  },
+  {
+    "q": "Who won the world cup?",
+    "target": null,
+    "found": null,
+    "ok": true,
+    "answer": "Informations insuffisantes. Contactez le support humain ou l\u2019\u00e9tablissement pour confirmation.",
+    "status": "Incertain",
+    "kind": "Avis simul\u00e9s",
+    "hits": [],
+    "context": "",
+    "score": 0.293,
+    "filters": {},
+    "query": "who won the world cup?",
+    "retrieval_ms": 699,
+    "ms": 699,
+    "escalate": true
+  },
+  {
+    "q": "How far is Mars?",
+    "target": null,
+    "found": null,
+    "ok": true,
+    "answer": "Informations insuffisantes. Contactez le support humain ou l\u2019\u00e9tablissement pour confirmation.",
+    "status": "Incertain",
+    "kind": "Avis simul\u00e9s",
+    "hits": [],
+    "context": "",
+    "score": 0.209,
+    "filters": {},
+    "query": "how far is mars?",
+    "retrieval_ms": 795,
+    "ms": 795,
+    "escalate": true
+  },
+  {
+    "q": "What are the most frequent complaints?",
+    "target": "SQL",
+    "found": "SQL",
+    "ok": true,
+    "answer": "[SQL] Tous les h\u00f4tels \u2022 Plaintes par th\u00e8me principal \u2022 breakfast = 3634, pool = 3618, location = 3600, staff = 3573, noise = 3557",
+    "status": "Extraits",
+    "kind": "Calcul sur avis simul\u00e9s",
+    "hits": [
+      {
+        "review_id": "SQL",
+        "hotel_name": "Tous les h\u00f4tels",
+        "body": "Plaintes par th\u00e8me principal \u2022 breakfast = 3634, pool = 3618, location = 3600, staff = 3573, noise = 3557"
+      }
+    ],
+    "context": "[SQL] Tous les h\u00f4tels \u2022 Plaintes par th\u00e8me principal \u2022 breakfast = 3634, pool = 3618, location = 3600, staff = 3573, noise = 3557",
+    "score": 1.0,
+    "filters": {},
+    "query": "what are the most frequent complaints?",
+    "retrieval_ms": 72,
+    "ms": 72,
+    "escalate": false
+  }
+]

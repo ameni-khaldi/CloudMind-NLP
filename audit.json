@@ -1,0 +1,289 @@
+{
+  "sha256": "c4b28f941177fc1ea191976e6df1e6a0309ca5d6103afb78a501d638b35bfd69",
+  "columns": {
+    "review_id": {
+      "distinct": 100000,
+      "missing": 0,
+      "distribution": null
+    },
+    "hotel_id": {
+      "distinct": 50,
+      "missing": 0,
+      "distribution": null
+    },
+    "hotel_name": {
+      "distinct": 50,
+      "missing": 0,
+      "distribution": null
+    },
+    "city": {
+      "distinct": 25,
+      "missing": 0,
+      "distribution": null
+    },
+    "country": {
+      "distinct": 18,
+      "missing": 0,
+      "distribution": {
+        "Tunisia": 15853,
+        "Spain": 8024,
+        "USA": 8098,
+        "Egypt": 3963,
+        "Canada": 3930,
+        "Thailand": 4015,
+        "UAE": 4073,
+        "Portugal": 4016,
+        "Greece": 4024,
+        "Turkey": 4030,
+        "France": 8111,
+        "Austria": 4061,
+        "United Kingdom": 3942,
+        "Japan": 4069,
+        "Morocco": 3918,
+        "Italy": 8032,
+        "Netherlands": 3893,
+        "Germany": 3948
+      }
+    },
+    "hotel_stars": {
+      "distinct": 3,
+      "missing": 0,
+      "distribution": {
+        "5": 21938,
+        "3": 40007,
+        "4": 38055
+      }
+    },
+    "customer_id": {
+      "distinct": 48554,
+      "missing": 0,
+      "distribution": null
+    },
+    "customer_segment": {
+      "distinct": 3,
+      "missing": 0,
+      "distribution": {
+        "Standard": 71910,
+        "Loyalty": 22044,
+        "VIP": 6046
+      }
+    },
+    "trip_type": {
+      "distinct": 4,
+      "missing": 0,
+      "distribution": {
+        "Leisure": 38159,
+        "Business": 23996,
+        "Family": 20863,
+        "Couple": 16982
+      }
+    },
+    "room_type": {
+      "distinct": 4,
+      "missing": 0,
+      "distribution": {
+        "Suite": 25266,
+        "Standard": 24692,
+        "Family": 24956,
+        "Deluxe": 25086
+      }
+    },
+    "booking_channel": {
+      "distinct": 4,
+      "missing": 0,
+      "distribution": {
+        "Corporate": 24958,
+        "OTA": 25087,
+        "Travel Agency": 24971,
+        "Direct": 24984
+      }
+    },
+    "stay_nights": {
+      "distinct": 10,
+      "missing": 0,
+      "distribution": {
+        "6": 9885,
+        "7": 10117,
+        "4": 9943,
+        "10": 10050,
+        "2": 9983,
+        "5": 9947,
+        "9": 10166,
+        "8": 9960,
+        "1": 10004,
+        "3": 9945
+      }
+    },
+    "review_date": {
+      "distinct": 1396,
+      "missing": 0,
+      "distribution": null
+    },
+    "check_in_date": {
+      "distinct": 1400,
+      "missing": 0,
+      "distribution": null
+    },
+    "rating": {
+      "distinct": 5,
+      "missing": 0,
+      "distribution": {
+        "4": 27346,
+        "3": 25996,
+        "2": 16283,
+        "1": 6805,
+        "5": 23570
+      }
+    },
+    "sentiment": {
+      "distinct": 3,
+      "missing": 0,
+      "distribution": {
+        "positive": 50916,
+        "neutral": 25996,
+        "negative": 23088
+      }
+    },
+    "sentiment_score": {
+      "distinct": 2004,
+      "missing": 0,
+      "distribution": null
+    },
+    "review_title": {
+      "distinct": 24,
+      "missing": 0,
+      "distribution": null
+    },
+    "review_text": {
+      "distinct": 70134,
+      "missing": 0,
+      "distribution": null
+    },
+    "primary_aspect": {
+      "distinct": 12,
+      "missing": 0,
+      "distribution": {
+        "breakfast": 8454,
+        "value": 8185,
+        "room": 8317,
+        "wifi": 8150,
+        "parking": 8345,
+        "location": 8369,
+        "check_in": 8321,
+        "noise": 8350,
+        "pool": 8357,
+        "air_conditioning": 8345,
+        "staff": 8388,
+        "cleanliness": 8419
+      }
+    },
+    "secondary_aspect": {
+      "distinct": 12,
+      "missing": 0,
+      "distribution": {
+        "air_conditioning": 8279,
+        "pool": 8348,
+        "breakfast": 8376,
+        "parking": 8375,
+        "staff": 8242,
+        "cleanliness": 8293,
+        "noise": 8299,
+        "location": 8237,
+        "value": 8260,
+        "wifi": 8459,
+        "room": 8426,
+        "check_in": 8406
+      }
+    },
+    "has_complaint": {
+      "distinct": 2,
+      "missing": 0,
+      "distribution": {
+        "0": 57491,
+        "1": 42509
+      }
+    },
+    "complaint_severity": {
+      "distinct": 4,
+      "missing": 0,
+      "distribution": {
+        "none": 57491,
+        "medium": 21205,
+        "high": 8517,
+        "low": 12787
+      }
+    },
+    "resolution_status": {
+      "distinct": 4,
+      "missing": 0,
+      "distribution": {
+        "not_applicable": 57491,
+        "resolved": 20780,
+        "unresolved": 13505,
+        "in_progress": 8224
+      }
+    },
+    "response_time_hours": {
+      "distinct": 718,
+      "missing": 70996,
+      "distribution": null
+    },
+    "resolved_in_days": {
+      "distinct": 15,
+      "missing": 79220,
+      "distribution": {
+        "": 79220,
+        "2": 1463,
+        "11": 1515,
+        "7": 1385,
+        "4": 1554,
+        "1": 1487,
+        "8": 1487,
+        "3": 1552,
+        "12": 1424,
+        "9": 1540,
+        "6": 1462,
+        "13": 1416,
+        "14": 1479,
+        "5": 1522,
+        "10": 1494
+      }
+    },
+    "would_recommend": {
+      "distinct": 2,
+      "missing": 0,
+      "distribution": {
+        "1": 59923,
+        "0": 40077
+      }
+    },
+    "helpful_votes": {
+      "distinct": 50,
+      "missing": 0,
+      "distribution": null
+    },
+    "language": {
+      "distinct": 1,
+      "missing": 0,
+      "distribution": {
+        "en": 100000
+      }
+    },
+    "is_synthetic": {
+      "distinct": 1,
+      "missing": 0,
+      "distribution": {
+        "1": 100000
+      }
+    },
+    "dataset_split": {
+      "distinct": 3,
+      "missing": 0,
+      "distribution": {
+        "train": 70000,
+        "validation": 10000,
+        "test": 20000
+      }
+    }
+  }
+}

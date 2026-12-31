@@ -1,0 +1,153 @@
+﻿<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CloudMind · Support</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#182b40;font:16px/1.55 system-ui;display:grid;grid-template-columns:265px 1fr}
+aside{background:#102941;color:#edfaff;padding:25px;min-height:100vh}strong{font-size:23px}strong span{color:#67e5c2}
+main{width:min(920px,94%);margin:30px auto;min-width:0}
+button,select,input{font:inherit;border:1px solid #ccd7e1;border-radius:10px;background:white;color:inherit;padding:10px 14px}
+button{cursor:pointer}button:hover,button.active{background:#daf6ef;color:#075e54}button:disabled{opacity:.55}
+aside select{width:100%;background:#203c57;border-color:#496177;margin:5px 0 14px}
+aside button,#send{background:#086b61;color:white;border:0}aside button{width:100%;margin:16px 0}label,small,summary{display:block;font-size:14px}summary{cursor:pointer;color:#087368}
+article,form{padding:20px;border-radius:16px;background:white;border:1px solid #dce4eb;margin:16px 0;overflow-wrap:anywhere}
+p{white-space:pre-wrap}small{color:#51687d;margin:8px 0}aside small{color:#acc6de}
+nav,form,.row{display:flex;gap:8px;flex-wrap:wrap}form{position:sticky;bottom:10px;box-shadow:0 8px 30px #18385712}form input{flex:1;min-width:120px}
+h1{font-size:clamp(26px,4vw,40px);letter-spacing:-1px;margin-bottom:0}h3{color:#087368;margin:0}
+meter{width:45%;margin-right:10px}table{width:100%;text-align:left;font-size:14px}td{padding:6px 0}
+@media(max-width:750px){body{display:block}aside{min-height:auto;padding:14px}main{margin-top:14px}article{padding:14px}}
+</style>
+<aside><strong><span>☁</span> CloudMind</strong><small>Support local · Avis simulés</small>
+<button id="clear">＋ Nouvelle discussion</button>
+<details open id="settings"><summary style="color:#78efd4">Paramètres de recherche</summary>
+<label>Recherche dans les avis<select id="mode"><option value="rerank">Hybride + reclassement</option><option value="semantic">Sémantique</option><option value="bm25">BM25</option><option value="hybrid" selected>Hybride</option></select></label>
+<div id="filters"></div><label><input type="checkbox" id="use"> Synthèse Qwen locale</label>
+<button id="reset">Effacer les filtres</button></details>
+<small>Les questions et votes sont enregistrés sur cet ordinateur. Évitez les données personnelles.</small><small>Réalisé par Ameni Khaldi et Khaled Abdelltif | M2DSSD</small></aside>
+<main><nav><button class="active">Discussion</button><button>Indicateurs</button><button>Guide</button><button>Laboratoire NLP</button></nav>
+<div id="error" role="alert"></div>
+<section><h1>Comment puis-je vous aider ?</h1>
+<p>Consultez le guide technique ou explorez les avis en anglais.</p>
+<div class="row" id="examples"></div>
+<div id="history" aria-live="polite"></div>
+<form><input id="question" maxlength="400" placeholder="Posez votre question…" required aria-label="Question"><button id="send" disabled>Envoyer ↑</button></form></section>
+<section hidden id="stats"></section><section hidden id="guide"><h1>Documentation</h1></section>
+<section hidden><h1>Du texte au vecteur</h1>
+<p>Testez un avis en anglais pour observer la segmentation et la prédiction du sentiment.</p>
+<form id="lab"><input aria-label="Avis à analyser" maxlength="500" required value="The room was clean. The staff were friendly."><button>Analyser</button></form>
+<div id="analysis"></div></section></main>
+<script>
+const $=id=>document.getElementById(id)
+$('lab').onsubmit=async e=>{
+ e.preventDefault()
+ const d=await api('lab',{q:$('lab').querySelector('input').value})
+ const box=$('analysis');box.replaceChildren()
+ const a=add(box,'article')
+ add(a,'h3','Sentiment prédit · '+d.sentiment.predicted_sentiment)
+ for(const [name,p] of Object.entries(d.sentiment.probabilities)){
+ const line=add(a,'div');add(line,'meter').value=p;add(line,'span',name+' · '+(100*p).toFixed(1)+' %')
+ }
+ for(const [title,value] of [['Phrases',d.sentences.join('\n')],['Jetons',d.tokens.join('  ')],['Vecteur · 12 premières coordonnées',d.vector.map(x=>x.toFixed(3)).join('   ')]]){
+ add(a,'h3',title);add(a,'p',value)
+ }
+ add(a,'h3','Projection en deux dimensions · ACP')
+ const canvas=add(a,'canvas');canvas.width=760;canvas.height=300;canvas.style.width='100%'
+ const ctx=canvas.getContext('2d')
+ function scale(i,length){
+ const xs=d.pca.map(row=>row[i]),min=Math.min(...xs),range=Math.max(...xs)-min
+ return x=>12+(length-24)*(x-min)/(range||1)
+ }
+ const X=scale(0,760),Y=scale(1,300)
+ d.pca.forEach(([x,y],i)=>{
+ const last=i===d.pca.length-1
+ ctx.fillStyle=last?'#c54010':'#08736888'
+ ctx.beginPath();ctx.arc(X(x),Y(y),last?8:4,0,2*Math.PI);ctx.fill()
+ })
+ add(a,'small','Orange · votre texte. Vert · les 150 premiers avis. La projection perd une partie des distances.')
+}
+function add(parent,tag,value=''){const el=document.createElement(tag);el.textContent=value;parent.append(el);return el}
+async function api(path,data={}){
+ $('error').textContent=''
+ try{
+ const res=await fetch('/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+ if(!res.ok)throw Error()
+ return await res.json()
+ }catch(e){$('error').textContent='Échec de la requête. Vérifiez le serveur puis réessayez.';throw e}
+}
+const filters=()=>Object.fromEntries([...document.querySelectorAll('#filters select')].filter(x=>x.value).map(x=>[x.name,x.value]))
+let previous='',metrics
+function source(parent,h){
+ const a=add(parent,'article')
+ add(a,'b',h.review_id+' · '+h.hotel_name)
+ add(a,'p',h.body)
+ if(h.before)add(a,'small','Rang initial '+h.before+' · Score '+h.score.toFixed(3)+' · '+h.sentiment)
+ if(h.url)add(a,'a','Consulter la source').href=h.url
+}
+async function init(){
+ const d=await api('init');metrics=d.metrics
+ for(const [k,title] of Object.entries({hotel_name:'Hôtel',country:'Pays',sentiment:'Sentiment',primary_aspect:'Thème principal',has_complaint:'Plainte (1 = oui)',rating:'Note',resolution_status:'Résolution'})){
+ const s=add(add($('filters'),'label',title),'select');s.name=k;s.add(new Option('Tous',''))
+ d.meta[k].forEach(x=>s.add(new Option(x,x)))
+ }
+ for(const [review_id,hotel_name,body,url] of d.docs)source($('guide'),{review_id,hotel_name,body,url})
+ for(const q of ['Comment filtrer les avis ?','Why are search results empty?','What did guests say about breakfast?','Plaintes fréquentes']){
+ add($('examples'),'button',q).onclick=()=>{$('question').value=q;$('question').focus()}
+ }
+ $('send').disabled=false
+}
+$('reset').onclick=()=>{document.querySelectorAll('#filters select').forEach(x=>x.selectedIndex=0);if(!$('stats').hidden)stats()}
+$('filters').onchange=()=>{if(!$('stats').hidden)stats()}
+$('clear').onclick=()=>{previous='';$('history').replaceChildren();$('question').value='';document.querySelector('nav button').click()}
+document.querySelector('form').onsubmit=async e=>{
+ e.preventDefault()
+ const q=$('question').value.trim()
+ if(!q||$('send').disabled)return
+ $('clear').disabled=$('send').disabled=true;$('send').textContent='Recherche…'
+ try{
+ const r=await api('chat',{q,previous,mode:$('mode').value,filters:filters(),use:$('use').checked})
+ previous=q
+ const a=add($('history'),'article')
+ add(a,'h3',q)
+ add(a,'small',[r.kind,r.status,r.ms+' ms',...Object.values(r.filters)].join(' · '))
+ add(a,'p',r.answer)
+ if(r.escalate)add(a,'b','À transmettre au support humain')
+ else{
+ const d=add(a,'details')
+ add(d,'summary','Sources et diagnostic · '+r.hits.length+' passage(s)')
+ add(d,'small','Requête : '+r.query+' · Recherche '+r.retrieval_ms+' ms · '+(r.kind.startsWith('Calcul')?'Calcul SQL':'Similarité indicative '+r.score+' (pas une probabilité)'))
+ r.hits.forEach(h=>source(d,h))
+ }
+ const row=add(a,'div');row.className='row'
+ for(const v of [1,0])add(row,'button',v?'Utile':'À améliorer').onclick=async()=>{await api('vote',{id:r.id,vote:v});row.textContent='Merci pour votre avis.'}
+ if($('question').value.trim()===q)$('question').value=''
+ a.scrollIntoView({block:'start'})
+ }finally{$('clear').disabled=$('send').disabled=false;$('send').textContent='Envoyer ↑'}
+}
+async function stats(){
+ const d=await api('stats',{filters:filters()}),box=$('stats');box.replaceChildren()
+ add(box,'h1','Avis simulés')
+ const [n,h,r,c]=d.counts
+ add(box,'p',n+' avis · '+h+' hôtels · Note moyenne '+(r??'—')+' · Plaintes '+(c??'—')+' %')
+ for(const [title,rows] of [['Sentiments',d.sentiment],['Plaintes par thème principal',d.topics]]){
+ const a=add(box,'article');add(a,'h3',title)
+ for(const [key,v] of rows){const line=add(a,'div'),m=add(line,'meter');m.max=Math.max(1,...rows.map(x=>x[1]));m.value=v;add(line,'span',key+' · '+v)}
+ }
+ const [total,ms,esc,vote]=d.usage
+ add(box,'p','Toutes sessions · '+total+' questions · '+(ms??0)+' ms en moyenne · '+(esc??0)+' incertaines · Votes positifs '+(vote==null?'—':Math.round(vote*100)+' %'))
+ for(const [size,data] of Object.entries(metrics)){
+ const a=add(box,'article');add(a,'h3','Évaluation hors ligne · '+size+' avis')
+ const t=add(a,'table')
+ for(const row of [['Méthode','P@5','MRR@5','nDCG@5'],...Object.entries(data).map(([k,x])=>[k,...[x.P5,x.MRR5,x.nDCG5].map(v=>v.toFixed(3))])]){
+ const tr=add(t,'tr');row.forEach(v=>add(tr,'td',v))}
+ }
+}
+document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>{
+ document.querySelectorAll('section').forEach((s,j)=>s.hidden=i!==j)
+ document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('active',x===b))
+ if(i===1)stats()
+})
+if(innerWidth<750)$('settings').open=false
+init()
+</script></html>
+
